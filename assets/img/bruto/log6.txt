@@ -1,0 +1,4 @@
+Gerando com gemini-2.5-flash-image...
+  saida: c:\Users\Gabriel\Desktop\PROJETOS\Outras-Empresas\nrt-site\assets\img\bruto\fechamento.jpg (2400x1100, fit=cover)
+
+Pronto: c:\Users\Gabriel\Desktop\PROJETOS\Outras-Empresas\nrt-site\assets\img\bruto\fechamento.jpg (138 KB)

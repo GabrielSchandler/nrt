@@ -1,0 +1,4 @@
+Gerando com gemini-2.5-flash-image...
+  saida: c:\Users\Gabriel\Desktop\PROJETOS\Outras-Empresas\nrt-site\assets\img\bruto\arquivo.jpg (1500x1000, fit=cover)
+
+Pronto: c:\Users\Gabriel\Desktop\PROJETOS\Outras-Empresas\nrt-site\assets\img\bruto\arquivo.jpg (108 KB)
