@@ -54,7 +54,7 @@ function iniciar() {
   // se a placa de vídeo descartar a cena, volta a foto da balança em vez de uma tela preta
   canvas.addEventListener("webglcontextlost", (e) => { e.preventDefault(); raiz.classList.remove("cena-pronta"); });
   canvas.addEventListener("webglcontextrestored", () => raiz.classList.add("cena-pronta"));
-  renderer.setPixelRatio(Math.min(devicePixelRatio, celular ? 1.25 : 1.5));
+  renderer.setPixelRatio(Math.min(devicePixelRatio, celular ? 1.5 : 1.25));
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
   renderer.toneMappingExposure = 0.92;
   renderer.shadowMap.enabled = true;
@@ -264,17 +264,21 @@ function iniciar() {
       void main() {
         vAltura = uv.y;
         vec4 mv = modelViewMatrix * vec4(position, 1.0);
-        vNormal = normalize(normalMatrix * normal);
-        vVista = normalize(-mv.xyz);
+        vNormal = normalMatrix * normal;
+        vVista = -mv.xyz;
         gl_Position = projectionMatrix * mv;
       }`,
     fragmentShader: `
       uniform vec3 uCor; uniform float uForca;
       varying float vAltura; varying vec3 vNormal; varying vec3 vVista;
       void main() {
-        float borda = pow(abs(dot(normalize(vNormal), normalize(vVista))), 2.2);
-        float queda = pow(vAltura, 1.6);
-        gl_FragColor = vec4(uCor, borda * queda * uForca);
+        // no vértice do cone a normal pode ser zero: normalize() daria NaN, e o brilho
+        // (bloom) espalha NaN em blocos pretos. Por isso a conta é protegida.
+        float comp = length(vNormal) * length(vVista);
+        float cosseno = comp > 1e-5 ? dot(vNormal, vVista) / comp : 0.0;
+        float borda = pow(clamp(abs(cosseno), 0.0, 1.0), 2.2);
+        float queda = pow(clamp(vAltura, 0.0, 1.0), 1.6);
+        gl_FragColor = vec4(uCor, clamp(borda * queda * uForca, 0.0, 1.0));
       }`,
   });
   const ALT_FEIXE = 10.5;
@@ -427,7 +431,7 @@ function iniciar() {
     if (economico || amostras > 90) return;
     if (aquecimento > 0) { aquecimento--; return; }
     somaDt += dt; amostras++;
-    if (amostras === 90 && (forcarEconomico || somaDt / amostras > 1 / 40)) {
+    if (amostras === 90 && (forcarEconomico || somaDt / amostras > 1 / 28)) {
       economico = true;
       brilho.enabled = false;
       renderer.setPixelRatio(1);
@@ -471,7 +475,8 @@ function iniciar() {
     const k = 1 - Math.exp(-dt * 3);
     pxSuave = aproximar(pxSuave, px, k);
     pySuave = aproximar(pySuave, py, k);
-    const orbita = 0.32 - e * 0.42 + pxSuave * 0.12 + (1 - ent) * 0.55;
+    // em tela em pé a câmera gira menos, para os pratos não saírem pela borda
+    const orbita = (0.32 - e * 0.42 + pxSuave * 0.12 + (1 - ent) * 0.55) * (retratoAtual ? 0.35 : 1);
     const dist = (retratoAtual ? 17 : 12.4) - e * 0.8 + (1 - ent) * 6;
     camera.position.set(Math.sin(orbita) * dist, 3.1 + e * 0.1 - pySuave * 0.35 + (1 - ent) * 2.2, Math.cos(orbita) * dist);
     camera.lookAt(alvoCamera);
