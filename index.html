@@ -3,179 +3,193 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>NRT Mediações | Análise de contratos e mediação</title>
-  <meta name="description" content="Entenda taxas, encargos e parcelas do seu contrato financeiro. Converse com a NRT Mediações sobre análise individual e possibilidades de negociação.">
-  <meta name="theme-color" content="#021b3a">
+  <title>NRT Mediações | Revisão de contratos financeiros</title>
+  <meta name="description" content="Análise de contratos de financiamento, empréstimo, consignado e crédito empresarial. Análise inicial sem custo, mediação com a instituição e atendimento pelo 0800 2020 176.">
+  <meta name="theme-color" content="#010c1e">
+  <meta name="color-scheme" content="dark">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="NRT Mediações">
-  <meta property="og:title" content="NRT Mediações | Análise de contratos e mediação">
-  <meta property="og:description" content="Mais clareza sobre taxas, encargos e parcelas. Conheça o processo de análise e converse com a NRT.">
+  <meta property="og:title" content="NRT Mediações | Revisão de contratos financeiros">
+  <meta property="og:description" content="Entenda taxas, encargos e parcelas do seu contrato. Análise inicial sem custo e mediação com a instituição.">
   <meta property="og:image" content="assets/img/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="preload" href="assets/fonts/eb-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/estilo.css">
-  <link rel="stylesheet" href="assets/css/efeitos.css">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "name": "NRT Mediações",
-    "description": "Análise de contratos financeiros e mediação para pessoas físicas e empresas.",
+    "description": "Análise técnica de contratos financeiros e mediação com instituições, para pessoas físicas e empresas. Análise inicial sem custo.",
     "slogan": "Revisão. Justiça. Equilíbrio.",
     "taxID": "68.390.516/0001-23",
     "email": "nrtmediacoes@gmail.com",
     "telephone": "+55-800-202-0176",
+    "openingHours": "Mo-Fr 09:00-18:00",
+    "areaServed": { "@type": "Country", "name": "Brasil" },
     "contactPoint": [
-      { "@type": "ContactPoint", "telephone": "+55-800-202-0176", "contactType": "customer service", "availableLanguage": "Portuguese" },
-      { "@type": "ContactPoint", "telephone": "+55-11-95138-1479", "contactType": "customer service", "contactOption": "WhatsApp", "availableLanguage": "Portuguese" }
+      { "@type": "ContactPoint", "telephone": "+55-800-202-0176", "contactType": "customer service", "areaServed": "BR", "availableLanguage": "Portuguese" },
+      { "@type": "ContactPoint", "telephone": "+55-11-95138-1479", "contactType": "customer service", "contactOption": "WhatsApp", "areaServed": "BR", "availableLanguage": "Portuguese" }
     ]
   }
   </script>
   <script>
-    document.documentElement.classList.add('js');
+    document.documentElement.classList.add("js");
     try {
-      if (!sessionStorage.getItem('nrt-intro') && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        document.documentElement.classList.add('intro-pendente');
-        sessionStorage.setItem('nrt-intro', '1');
-        setTimeout(function () { document.documentElement.classList.remove('intro-pendente'); }, 1200);
+      if (!sessionStorage.getItem("nrt-intro") && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.documentElement.classList.add("intro-pendente");
+        sessionStorage.setItem("nrt-intro", "1");
+        setTimeout(function () { document.documentElement.classList.remove("intro-pendente"); }, 1300);
       }
-    } catch (e) { document.documentElement.classList.remove('intro-pendente'); }
+    } catch (e) { document.documentElement.classList.remove("intro-pendente"); }
   </script>
 </head>
 <body>
   <a class="pular" href="#conteudo">Pular para o conteúdo</a>
-  <div class="marca-intro" aria-hidden="true"><img src="assets/img/monograma.webp" width="240" height="111" alt=""><span>Revisão. Justiça. Equilíbrio.</span></div>
+  <div class="intro" aria-hidden="true">
+    <img src="assets/img/monograma.webp" width="240" height="111" alt="">
+    <span>Revisão. Justiça. Equilíbrio.</span>
+  </div>
 
   <header class="topo" id="topo">
-    <a class="marca" href="#conteudo" aria-label="NRT Mediações, início">
+    <a class="marca" href="#conteudo" aria-label="NRT Mediações, início" translate="no">
       <img src="assets/img/monograma.webp" alt="" width="240" height="111">
       <span>NRT Mediações</span>
     </a>
     <nav class="menu" id="menu" aria-label="Principal">
       <a href="#como-funciona">Como funciona</a>
+      <a href="#o-que-analisamos">O que analisamos</a>
       <a href="#contratos">Contratos</a>
       <a href="#pre-analise">Pré-análise</a>
       <a href="#duvidas">Dúvidas</a>
-      <a href="#contato">Contato</a>
+      <a class="menu__contato" href="#contato">Contato</a>
     </nav>
     <div class="topo__acoes">
-      <a class="topo__0800" href="tel:08002020176">0800 2020 176</a>
+      <a class="topo__0800" href="tel:08002020176"><small>Ligação gratuita</small>0800&nbsp;2020&nbsp;176</a>
       <a class="botao botao--pequeno" href="https://wa.me/5511951381479?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20NRT%20e%20gostaria%20de%20revisar%20meu%20contrato." target="_blank" rel="noopener">WhatsApp</a>
-      <button class="topo__abrir" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <button class="topo__abrir" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span class="topo__icone" aria-hidden="true"></span>
+      </button>
     </div>
   </header>
 
   <main id="conteudo">
 
-    <!-- ABERTURA: o objeto aceso no quarto escuro é a balança da marca -->
+    <!-- ABERTURA: a balança da marca como instrumento de medição -->
     <section class="abertura" aria-labelledby="titulo-principal">
-     <div class="abertura__palco">
-      <canvas class="abertura__cena" aria-hidden="true"></canvas>
-      <div class="abertura__texto">
-        <h1 id="titulo-principal" class="abertura__titulo">
-          Entenda o custo<br>do seu contrato.
-        </h1>
-        <p class="abertura__apoio">
-          A NRT analisa contratos financeiros e organiza as informações que importam:
-          taxas, encargos e parcelas. Com esse diagnóstico, você pode avaliar
-          possibilidades de negociação e revisão para o seu caso.
-        </p>
-        <div class="abertura__acoes">
-          <a class="botao" href="https://wa.me/5511951381479?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20NRT%20e%20gostaria%20de%20revisar%20meu%20contrato." target="_blank" rel="noopener">Conversar sobre meu contrato</a>
-          <a class="link-seta" href="#pre-analise">Fazer a pré-análise</a>
+      <div class="abertura__palco">
+        <canvas class="abertura__cena" aria-hidden="true"></canvas>
+        <div class="abertura__texto">
+          <h1 id="titulo-principal" class="abertura__titulo">Entenda o custo do seu contrato.</h1>
+          <p class="abertura__apoio">
+            A NRT analisa contratos financeiros e organiza o que importa: taxas,
+            encargos e parcelas. Com o diagnóstico em mãos, você avalia a negociação
+            e a revisão do seu caso.
+          </p>
+          <div class="abertura__acoes">
+            <a class="botao" href="https://wa.me/5511951381479?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20NRT%20e%20gostaria%20de%20revisar%20meu%20contrato." target="_blank" rel="noopener">Conversar sobre meu contrato</a>
+            <a class="botao botao--vazado" href="#pre-analise">Fazer a pré-análise</a>
+          </div>
+          <ul class="selos" aria-label="Condições do atendimento">
+            <li>Análise inicial sem custo</li>
+            <li>Segunda a sexta, das 9h às 18h</li>
+            <li>0800 gratuito de fixo e celular</li>
+          </ul>
+        </div>
+
+        <figure class="abertura__imagem">
+          <img src="assets/img/balanca.webp" alt="Balança de latão com os dois pratos nivelados sobre uma mesa escura, iluminada por uma luz dourada lateral" width="1000" height="1013" fetchpriority="high">
+        </figure>
+        <a class="rolar" href="#como-funciona" aria-label="Ir para como funciona"><span class="rolar__mouse" aria-hidden="true"></span><span>Role para equilibrar a balança</span></a>
+
+        <div class="leitura" aria-hidden="true">
+          <div class="leitura__valor"><span>Inclinação</span><strong class="leitura__graus">15,5°</strong></div>
+          <div class="leitura__escala"><span class="leitura__nivel"></span></div>
+          <div class="leitura__legenda"><span>Role para equilibrar</span><span class="leitura__fim">Equilíbrio</span></div>
         </div>
       </div>
-
-      <figure class="abertura__imagem">
-        <img src="assets/img/balanca.webp" alt="Balança de latão com os dois pratos nivelados sobre uma mesa escura, iluminada por uma luz dourada lateral" width="1000" height="1013" fetchpriority="high">
-      </figure>
-
-      <div class="equilibrio" aria-hidden="true">
-        <span class="equilibrio__rotulo">Role para equilibrar</span>
-        <span class="equilibrio__trilho"><span class="equilibrio__nivel"></span></span>
-        <span class="equilibrio__fim">Equilíbrio</span>
-      </div>
-     </div>
     </section>
 
-    <section class="resumo" aria-label="Em resumo">
-      <ul class="fatos">
-        <li><strong>Pessoa física e empresa</strong><span>Análise individual de contratos de crédito.</span></li>
-        <li><strong>Análise individual</strong><span>Você entende os custos antes de decidir o próximo passo.</span></li>
-        <li><strong><a href="tel:08002020176">0800 2020 176</a></strong><span>Um canal direto para conversar com a equipe.</span></li>
+    <!-- PAINEL DE LEITURA -->
+    <section class="painel" aria-label="Em resumo">
+      <ul class="painel__lista">
+        <li class="painel__item">
+          <span class="icone3d" style="--atraso:0s" aria-hidden="true"><span class="icone3d__giro"><img src="assets/img/icone-pessoas.webp" alt="" width="352" height="352" loading="lazy"></span></span>
+          <div><strong>Pessoa física e empresa</strong><span>Financiamento, empréstimo, consignado, cartão e crédito empresarial.</span></div>
+        </li>
+        <li class="painel__item">
+          <span class="icone3d" style="--atraso:0.7s" aria-hidden="true"><span class="icone3d__giro"><img src="assets/img/icone-balanca.webp" alt="" width="352" height="352" loading="lazy"></span></span>
+          <div><strong>Análise inicial sem custo</strong><span>Você entende o contrato antes de assumir qualquer compromisso.</span></div>
+        </li>
+        <li class="painel__item">
+          <span class="icone3d" style="--atraso:1.4s" aria-hidden="true"><span class="icone3d__giro"><img src="assets/img/icone-telefone.webp" alt="" width="352" height="352" loading="lazy"></span></span>
+          <div><strong><a href="tel:08002020176">0800 2020 176</a></strong><span>Ligação gratuita de fixo e celular, de segunda a sexta, das 9h às 18h.</span></div>
+        </li>
       </ul>
     </section>
 
-    <!-- COMO FUNCIONA: o que você entrega e o que a NRT devolve -->
+    <!-- COMO FUNCIONA -->
     <section class="processo" id="como-funciona" aria-labelledby="titulo-processo">
-      <h2 id="titulo-processo" class="titulo-secao">Do contrato à negociação</h2>
+      <div class="processo__lado">
+        <h2 id="titulo-processo" class="titulo-secao">Do contrato à negociação</h2>
+        <p class="processo__intro">Quatro etapas, cada uma com o que você entrega e o que a NRT devolve.</p>
+        <p class="processo__contador" aria-hidden="true">Etapa <strong class="processo__atual">1</strong> de 4</p>
+      </div>
       <ol class="processo__lista">
-        <li class="etapa revela">
-          <p class="etapa__frase">Primeiro, você nos envia o contrato.</p>
-          <div class="etapa__voce">
-            <span class="etapa__quem">Você envia</span>
-            <p>Uma cópia legível do contrato e, se tiver, boletos ou extrato das parcelas. A equipe orienta quais outros documentos serão necessários.</p>
-          </div>
-          <div class="etapa__nrt">
-            <span class="etapa__quem">A NRT devolve</span>
-            <p>Uma leitura dos principais custos: taxa de juros, custo efetivo total, tarifas, seguros e encargos, comparados com as condições contratadas.</p>
+        <li class="etapa">
+          <h3 class="etapa__frase">Você nos envia o contrato.</h3>
+          <div class="etapa__par">
+            <div class="etapa__voce"><span class="etapa__quem">Você envia</span><p>Uma cópia legível do contrato e, se tiver, boletos ou o extrato das parcelas. A equipe orienta sobre outros documentos.</p></div>
+            <div class="etapa__nrt"><span class="etapa__quem">A NRT devolve</span><p>A leitura dos principais custos: taxa de juros, custo efetivo total, tarifas, seguros e encargos, comparados com o que foi contratado.</p></div>
           </div>
         </li>
-        <li class="etapa revela">
-          <p class="etapa__frase">Depois, a análise vira número.</p>
-          <div class="etapa__voce">
-            <span class="etapa__quem">Você decide</span>
-            <p>Com o diagnóstico em mãos, você entende o que está pagando antes de assumir qualquer compromisso.</p>
-          </div>
-          <div class="etapa__nrt">
-            <span class="etapa__quem">A NRT devolve</span>
-            <p>Uma explicação dos valores e de eventuais diferenças que mereçam avaliação, com base nos documentos apresentados.</p>
+        <li class="etapa">
+          <h3 class="etapa__frase">A análise vira número.</h3>
+          <div class="etapa__par">
+            <div class="etapa__voce"><span class="etapa__quem">Você decide</span><p>Com o diagnóstico em mãos, você entende o que está pagando antes de assumir qualquer compromisso.</p></div>
+            <div class="etapa__nrt"><span class="etapa__quem">A NRT devolve</span><p>A explicação dos valores e das diferenças que merecem atenção, com base nos documentos apresentados.</p></div>
           </div>
         </li>
-        <li class="etapa revela">
-          <p class="etapa__frase">Então, buscamos o acordo.</p>
-          <div class="etapa__voce">
-            <span class="etapa__quem">Você acompanha</span>
-            <p>Cada proposta recebida da instituição é apresentada a você, com o que ela significa em parcela e em saldo.</p>
-          </div>
-          <div class="etapa__nrt">
-            <span class="etapa__quem">A NRT conduz</span>
-            <p>Quando fizer sentido para o caso, a busca por uma solução negociada com a instituição, usando as informações do diagnóstico.</p>
+        <li class="etapa">
+          <h3 class="etapa__frase">Buscamos o acordo.</h3>
+          <div class="etapa__par">
+            <div class="etapa__voce"><span class="etapa__quem">Você acompanha</span><p>Cada proposta da instituição chega até você, com o que ela significa em parcela e em saldo.</p></div>
+            <div class="etapa__nrt"><span class="etapa__quem">A NRT conduz</span><p>A mediação com o banco ou a financeira, sustentada pelos números do diagnóstico.</p></div>
           </div>
         </li>
-        <li class="etapa etapa--final revela">
-          <p class="etapa__frase">Se não houver acordo, avalie os próximos passos.</p>
-          <div class="etapa__final">
+        <li class="etapa etapa--final">
+          <h3 class="etapa__frase">Se não houver acordo, seguimos com você.</h3>
+          <figure class="etapa__foto">
             <img src="assets/img/mediacao.webp" alt="Sala de mediação vazia ao anoitecer, com mesa oval, duas poltronas frente a frente e dois maços de documentos" width="1400" height="933" loading="lazy">
-            <div class="etapa__nrt">
-              <span class="etapa__quem">Próximos passos</span>
-              <p>O diagnóstico pode ajudar a discutir outras alternativas. A possibilidade de ação revisional depende de avaliação individual por advogado habilitado.</p>
-            </div>
-          </div>
+          </figure>
+          <div class="etapa__nrt"><span class="etapa__quem">Próximos passos</span><p>A NRT apresenta as alternativas para o seu caso, incluindo a ação revisional, e acompanha cada etapa com base no mesmo diagnóstico.</p></div>
         </li>
       </ol>
     </section>
 
-    <!-- O QUE ANALISAMOS: o próprio contrato, com notas nas margens -->
+    <!-- O QUE ANALISAMOS -->
     <section class="prancha" id="o-que-analisamos" aria-labelledby="titulo-prancha">
-      <h2 id="titulo-prancha" class="titulo-secao prancha__titulo">O que o diagnóstico lê</h2>
-      <p class="prancha__intro">Um contrato de financiamento de veículo, em exemplo ilustrativo. Passe pelas notas para ver cada ponto que a análise confere.</p>
+      <div class="prancha__cabeca">
+        <h2 id="titulo-prancha" class="titulo-secao">O que o diagnóstico lê</h2>
+        <p>Um contrato de financiamento de veículo, em exemplo ilustrativo. Toque ou passe o mouse nas notas para ver cada ponto que a análise confere.</p>
+      </div>
 
       <div class="prancha__mesa">
         <ul class="notas notas--esq">
-          <li><button type="button" class="nota" data-alvo="taxa"><strong>Taxa de juros</strong><span>Confere se a taxa aplicada nas parcelas é a mesma que está escrita no contrato.</span></button></li>
+          <li><button type="button" class="nota" data-alvo="taxa"><strong>Taxa de juros</strong><span>Confere se a taxa aplicada nas parcelas é a mesma escrita no contrato.</span></button></li>
           <li><button type="button" class="nota" data-alvo="cet"><strong>Custo efetivo total</strong><span>O CET soma juros, tarifas, seguros e impostos. A distância entre ele e a taxa anunciada diz muito.</span></button></li>
-          <li><button type="button" class="nota" data-alvo="tarifas"><strong>Tarifas</strong><span>A análise confere a previsão contratual e os documentos relativos às cobranças.</span></button></li>
+          <li><button type="button" class="nota" data-alvo="tarifas"><strong>Tarifas</strong><span>Confere a previsão no contrato e os documentos de cada cobrança.</span></button></li>
         </ul>
 
         <div class="contrato" data-ui aria-label="Exemplo ilustrativo de contrato de financiamento">
+          <span class="contrato__varredura" aria-hidden="true"></span>
           <div class="contrato__cabeca">
             <span class="contrato__tipo">Cédula de crédito bancário</span>
             <span class="contrato__num">Exemplo ilustrativo</span>
@@ -205,94 +219,117 @@
         </div>
 
         <ul class="notas notas--dir">
-          <li><button type="button" class="nota" data-alvo="seguro"><strong>Seguro prestamista</strong><span>Verificamos como o seguro foi apresentado, contratado e incluído no custo.</span></button></li>
-          <li><button type="button" class="nota" data-alvo="iof"><strong>Valor financiado</strong><span>Tudo o que entrou no saldo além do valor liberado passa a render juros por todo o prazo.</span></button></li>
-          <li><button type="button" class="nota" data-alvo="amortizacao"><strong>Capitalização e amortização</strong><span>As regras do contrato ajudam a explicar a evolução do saldo e das parcelas.</span></button></li>
+          <li><button type="button" class="nota" data-alvo="seguro"><strong>Seguro prestamista</strong><span>Verifica como o seguro foi apresentado, contratado e incluído no custo.</span></button></li>
+          <li><button type="button" class="nota" data-alvo="iof"><strong>Valor financiado</strong><span>Tudo o que entrou no saldo além do valor liberado rende juros por todo o prazo.</span></button></li>
+          <li><button type="button" class="nota" data-alvo="amortizacao"><strong>Capitalização e amortização</strong><span>As regras do contrato explicam a evolução do saldo e das parcelas.</span></button></li>
         </ul>
       </div>
     </section>
 
-    <!-- MANIFESTO EM ESCADA: o lema da marca -->
-    <section class="escada" aria-label="Nosso princípio">
-      <p class="escada__frase">
-        <span class="escada__linha">Clareza muda a conversa.</span>
+    <!-- MANIFESTO: o lema se preenche de ouro com a rolagem -->
+    <section class="manifesto" aria-label="Nosso princípio">
+      <p class="manifesto__lema">
+        <span class="manifesto__palavra" data-texto="Revisão.">Revisão.</span>
+        <span class="manifesto__palavra" data-texto="Justiça.">Justiça.</span>
+        <span class="manifesto__palavra" data-texto="Equilíbrio.">Equilíbrio.</span>
       </p>
-      <div class="escada__fotos">
-        <img src="assets/img/contrato.webp" alt="Caneta-tinteiro dourada sobre a página de um contrato, com um trecho sublinhado" width="940" height="640" loading="lazy">
-        <img src="assets/img/arquivo.webp" alt="Pastas de arquivo em estante escura, amarradas com fitas douradas, uma delas iluminada" width="1400" height="933" loading="lazy">
+      <div class="manifesto__base">
+        <p class="manifesto__frase">Clareza muda a conversa. Um contrato entendido em números é um contrato que pode ser negociado.</p>
+        <div class="manifesto__fotos">
+          <figure><img src="assets/img/contrato.webp" alt="Caneta-tinteiro dourada sobre a página de um contrato, com um trecho sublinhado" width="940" height="640" loading="lazy"></figure>
+          <figure><img src="assets/img/arquivo.webp" alt="Pastas de arquivo em estante escura, amarradas com fitas douradas, uma delas iluminada" width="1400" height="933" loading="lazy"></figure>
+        </div>
       </div>
-      <p class="escada__nota">Revisão. Justiça. Equilíbrio.<br>As três palavras que assinam a NRT.</p>
     </section>
 
-    <!-- CONTRATOS: fileira arrastável -->
+    <!-- CONTRATOS -->
     <section class="contratos" id="contratos" aria-labelledby="titulo-contratos">
       <div class="contratos__cabeca">
         <h2 id="titulo-contratos" class="titulo-secao">Contratos que revisamos</h2>
-        <p>Arraste para o lado. Cada modalidade tem pontos próprios que a análise confere.</p>
+        <p>Cada modalidade tem pontos próprios que a análise confere.</p>
       </div>
-      <div class="fileira" tabindex="0" aria-label="Modalidades de contrato, role para o lado">
+      <div class="mosaico" tabindex="0" aria-label="Modalidades de contrato">
         <article class="modalidade modalidade--foto">
-          <img src="assets/img/chaves.webp" alt="Chave de carro e chave de casa sobre uma pasta de documentos de financiamento, ao lado de uma calculadora" width="1400" height="933" loading="lazy">
-          <h3>Financiamento de veículo</h3>
-          <p>Carro, moto, caminhão ou máquina. Cada financiamento tem condições que precisam ser lidas em conjunto.</p>
-          <ul>
-            <li>Seguro prestamista incluído na parcela</li>
-            <li>Tarifas de avaliação e registro</li>
-            <li>Taxa diferente da contratada</li>
-          </ul>
-          <a class="link-seta modalidade__link" href="https://wa.me/5511951381479?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20NRT%20e%20quero%20revisar%20meu%20contrato%20de%20financiamento%20de%20ve%C3%ADculo." target="_blank" rel="noopener">Revisar este contrato</a>
+          <figure class="modalidade__foto"><img src="assets/img/chaves.webp" alt="Chave de carro e chave de casa sobre uma pasta de documentos de financiamento, ao lado de uma calculadora" width="1400" height="933" loading="lazy"></figure>
+          <span class="icone3d icone3d--sobre" style="--atraso:.3s" aria-hidden="true"><span class="icone3d__giro"><img src="assets/img/icone-carro.webp" alt="" width="352" height="352" loading="lazy"></span></span>
+          <div class="modalidade__corpo">
+            <h3>Financiamento de veículo</h3>
+            <p>Carro, moto, caminhão ou máquina. As condições precisam ser lidas em conjunto.</p>
+            <ul>
+              <li>Seguro prestamista incluído na parcela</li>
+              <li>Tarifas de avaliação e registro</li>
+              <li>Taxa diferente da contratada</li>
+            </ul>
+            <a class="modalidade__link" href="https://wa.me/5511951381479?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20NRT%20e%20quero%20revisar%20meu%20contrato%20de%20financiamento%20de%20ve%C3%ADculo." target="_blank" rel="noopener">Revisar financiamento de veículo</a>
+          </div>
         </article>
         <article class="modalidade">
-          <h3>Financiamento de imóvel</h3>
-          <p>Nos contratos longos, pequenas diferenças de taxa ou índice podem mudar o custo total.</p>
-          <ul>
-            <li>Sistema de amortização (SAC ou Price)</li>
-            <li>Correção monetária pelo índice do contrato</li>
-            <li>Seguros habitacionais MIP e DFI</li>
-          </ul>
-          <a class="link-seta modalidade__link" href="https://wa.me/5511951381479?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20NRT%20e%20quero%20revisar%20meu%20contrato%20de%20financiamento%20de%20im%C3%B3vel." target="_blank" rel="noopener">Revisar este contrato</a>
+          <div class="modalidade__corpo">
+            <span class="icone3d" style="--atraso:0.6s" aria-hidden="true"><span class="icone3d__giro"><img src="assets/img/icone-casa.webp" alt="" width="352" height="352" loading="lazy"></span></span>
+            <h3>Financiamento de imóvel</h3>
+            <p>Nos contratos longos, pequenas diferenças de taxa ou índice mudam o custo total.</p>
+            <ul>
+              <li>Sistema de amortização (SAC ou Price)</li>
+              <li>Correção pelo índice do contrato</li>
+              <li>Seguros habitacionais MIP e DFI</li>
+            </ul>
+            <a class="modalidade__link" href="https://wa.me/5511951381479?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20NRT%20e%20quero%20revisar%20meu%20contrato%20de%20financiamento%20de%20im%C3%B3vel." target="_blank" rel="noopener">Revisar financiamento de imóvel</a>
+          </div>
         </article>
         <article class="modalidade">
-          <h3>Empréstimo pessoal e cartão</h3>
-          <p>Empréstimo, cheque especial e rotativo do cartão, inclusive operações renegociadas.</p>
-          <ul>
-            <li>Juros antigos embutidos na renegociação</li>
-            <li>Cheque especial acima do limite regulado</li>
-            <li>Encargos que não constam do contrato</li>
-          </ul>
-          <a class="link-seta modalidade__link" href="https://wa.me/5511951381479?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20NRT%20e%20quero%20revisar%20meu%20contrato%20de%20empr%C3%A9stimo%20ou%20cart%C3%A3o%20de%20cr%C3%A9dito." target="_blank" rel="noopener">Revisar este contrato</a>
+          <div class="modalidade__corpo">
+            <span class="icone3d" style="--atraso:1.2s" aria-hidden="true"><span class="icone3d__giro"><img src="assets/img/icone-cartao.webp" alt="" width="352" height="352" loading="lazy"></span></span>
+            <h3>Empréstimo pessoal e cartão</h3>
+            <p>Empréstimo, cheque especial e rotativo do cartão, inclusive dívidas renegociadas.</p>
+            <ul>
+              <li>Juros antigos embutidos na renegociação</li>
+              <li>Cheque especial acima do limite regulado</li>
+              <li>Encargos que não constam do contrato</li>
+            </ul>
+            <a class="modalidade__link" href="https://wa.me/5511951381479?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20NRT%20e%20quero%20revisar%20meu%20contrato%20de%20empr%C3%A9stimo%20ou%20cart%C3%A3o%20de%20cr%C3%A9dito." target="_blank" rel="noopener">Revisar empréstimo ou cartão</a>
+          </div>
         </article>
         <article class="modalidade">
-          <h3>Consignado</h3>
-          <p>Para aposentados, servidores e trabalhadores. A forma de desconto não substitui a leitura das condições.</p>
-          <ul>
-            <li>Margem consignável ultrapassada</li>
-            <li>Cartão consignado vendido como empréstimo</li>
-            <li>Refinanciamentos em sequência</li>
-          </ul>
-          <a class="link-seta modalidade__link" href="https://wa.me/5511951381479?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20NRT%20e%20quero%20revisar%20meu%20contrato%20de%20consignado." target="_blank" rel="noopener">Revisar este contrato</a>
+          <div class="modalidade__corpo">
+            <span class="icone3d" style="--atraso:1.8s" aria-hidden="true"><span class="icone3d__giro"><img src="assets/img/icone-carteira.webp" alt="" width="352" height="352" loading="lazy"></span></span>
+            <h3>Consignado</h3>
+            <p>Aposentados, servidores e trabalhadores. Desconto em folha não dispensa a leitura das condições.</p>
+            <ul>
+              <li>Margem consignável ultrapassada</li>
+              <li>Cartão consignado vendido como empréstimo</li>
+              <li>Refinanciamentos em sequência</li>
+            </ul>
+            <a class="modalidade__link" href="https://wa.me/5511951381479?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20NRT%20e%20quero%20revisar%20meu%20contrato%20de%20consignado." target="_blank" rel="noopener">Revisar consignado</a>
+          </div>
         </article>
         <article class="modalidade">
-          <h3>Crédito empresarial</h3>
-          <p>Capital de giro, antecipação de recebíveis e leasing têm estruturas de custo diferentes.</p>
-          <ul>
-            <li>Deságio na antecipação de recebíveis</li>
-            <li>Garantias e avais desproporcionais</li>
-            <li>Renovação automática em condição pior</li>
-          </ul>
-          <a class="link-seta modalidade__link" href="https://wa.me/5511951381479?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20NRT%20e%20quero%20revisar%20meu%20contrato%20de%20cr%C3%A9dito%20empresarial." target="_blank" rel="noopener">Revisar este contrato</a>
+          <div class="modalidade__corpo">
+            <span class="icone3d" style="--atraso:2.4s" aria-hidden="true"><span class="icone3d__giro"><img src="assets/img/icone-empresa.webp" alt="" width="352" height="352" loading="lazy"></span></span>
+            <h3>Crédito empresarial</h3>
+            <p>Capital de giro, antecipação de recebíveis e leasing têm estruturas de custo próprias.</p>
+            <ul>
+              <li>Deságio na antecipação de recebíveis</li>
+              <li>Garantias e avais desproporcionais</li>
+              <li>Renovação automática em condição pior</li>
+            </ul>
+            <a class="modalidade__link" href="https://wa.me/5511951381479?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20NRT%20e%20quero%20revisar%20meu%20contrato%20de%20cr%C3%A9dito%20empresarial." target="_blank" rel="noopener">Revisar crédito empresarial</a>
+          </div>
         </article>
       </div>
+      <div class="mosaico__pontos" aria-hidden="true"></div>
     </section>
 
-    <!-- PRÉ-ANÁLISE: a coisa viva da página -->
+    <!-- PRÉ-ANÁLISE -->
     <section class="pre" id="pre-analise" aria-labelledby="titulo-pre">
       <div class="pre__texto">
-        <h2 id="titulo-pre" class="titulo-secao">Pré-análise guiada</h2>
-        <p>Responda algumas perguntas rápidas sobre o seu contrato. Ao final, organizamos um resumo e você o envia pelo WhatsApp para a equipe da NRT.</p>
-        <p class="pre__aviso">Suas respostas ficam neste navegador durante a pré-análise. Elas só seguem para o WhatsApp se você abrir e enviar a mensagem preparada.</p>
+        <h2 id="titulo-pre" class="titulo-secao">Pré-análise em dois minutos</h2>
+        <p>Responda algumas perguntas sobre o seu contrato. No fim, organizamos um resumo para você enviar pelo WhatsApp à equipe da NRT.</p>
+        <ul class="pre__garantias">
+          <li>A análise inicial é sem custo e sem compromisso.</li>
+          <li>Suas respostas ficam só no seu navegador até você enviar.</li>
+          <li>Resposta da equipe de segunda a sexta, das 9h às 18h.</li>
+        </ul>
       </div>
-
       <div class="quiz" id="quiz" aria-live="polite">
         <noscript>
           <p class="quiz__semjs">Para a pré-análise, chame a NRT no <a href="https://wa.me/5511951381479">WhatsApp (11) 95138-1479</a> ou ligue no <a href="tel:08002020176">0800 2020 176</a>.</p>
@@ -303,93 +340,108 @@
     <!-- QUEM SOMOS -->
     <section class="sobre" id="sobre" aria-labelledby="titulo-sobre">
       <div class="sobre__painel">
-        <h2 id="titulo-sobre" class="sobre__titulo">Mediação antes do litígio.</h2>
-        <div class="sobre__arco" aria-hidden="true">
+        <div class="sobre__emblema" aria-hidden="true">
+          <span class="sobre__anel sobre__anel--1"></span>
+          <span class="sobre__anel sobre__anel--2"></span>
           <img src="assets/img/logo-completo.webp" alt="" width="900" height="563" loading="lazy">
         </div>
-        <div class="sobre__blocos">
-          <div class="revela">
-            <h3>Quem é a NRT</h3>
-            <p>A NRT Mediações apresenta uma leitura organizada de contratos financeiros para pessoas físicas e empresas. O diagnóstico parte dos documentos do caso, sem promessa de redução ou resultado.</p>
-          </div>
-          <div class="revela">
-            <h3>Por que mediação</h3>
-            <p>Uma proposta fundamentada pode abrir espaço para o diálogo com a instituição. Se a negociação não resolver, os próximos passos dependem de uma avaliação individual do caso.</p>
-          </div>
-          <dl class="sobre__valores revela">
+        <div class="sobre__texto">
+          <h2 id="titulo-sobre" class="titulo-secao">Mediação antes do litígio.</h2>
+          <p>A NRT Mediações faz a leitura técnica de contratos financeiros de pessoas físicas e empresas. O diagnóstico parte dos documentos do caso, sem promessa de redução ou resultado.</p>
+          <p>Uma proposta fundamentada abre espaço para o diálogo com a instituição e costuma resolver com menos desgaste do que um processo. Quando o acordo não vem, o mesmo diagnóstico sustenta os próximos passos.</p>
+          <dl class="sobre__valores">
             <div><dt>Revisão</dt><dd>Cada cláusula lida e conferida.</dd></div>
-            <div><dt>Justiça</dt><dd>Informações claras para avaliar cobranças.</dd></div>
-            <div><dt>Equilíbrio</dt><dd>Buscar uma solução adequada ao caso.</dd></div>
+            <div><dt>Justiça</dt><dd>Pagar o que foi contratado, não mais.</dd></div>
+            <div><dt>Equilíbrio</dt><dd>Uma solução sustentável com a instituição.</dd></div>
           </dl>
         </div>
       </div>
     </section>
 
-    <!-- DÚVIDAS: perguntas grandes, respostas ao lado, sempre abertas -->
+    <!-- DÚVIDAS -->
     <section class="duvidas" id="duvidas" aria-labelledby="titulo-duvidas">
-      <h2 id="titulo-duvidas" class="duvidas__titulo">Dúvidas frequentes</h2>
-      <dl class="duvidas__lista">
-        <div class="duvida revela">
-          <dt>Quais contratos podem ser revisados?</dt>
-          <dd>Financiamento de veículo e de imóvel, empréstimo pessoal, cheque especial, cartão de crédito, consignado, leasing e crédito empresarial. Atendemos pessoa física e pessoa jurídica.</dd>
-        </div>
-        <div class="duvida revela">
-          <dt>Como funciona a análise inicial?</dt>
-          <dd>Você apresenta seu contrato e a equipe explica quais documentos e informações são necessários para avaliar o caso. Consulte as condições do atendimento antes de prosseguir.</dd>
-        </div>
-        <div class="duvida revela">
-          <dt>Taxa acima da média do Banco Central já é abusiva?</dt>
-          <dd>Não por si só. A média divulgada pelo Banco Central é um parâmetro de comparação; o Superior Tribunal de Justiça exige que a abusividade seja demonstrada no caso concreto. Por isso cada contrato é analisado individualmente.</dd>
-        </div>
-        <div class="duvida revela">
-          <dt>Devo parar de pagar as parcelas durante a revisão?</dt>
-          <dd>Não altere os pagamentos por conta própria sem orientação individualizada. O pedido de revisão não suspende automaticamente as obrigações do contrato, e o atraso pode ter consequências relevantes.</dd>
-        </div>
-        <div class="duvida revela">
-          <dt>Contrato já quitado pode ser revisado?</dt>
-          <dd>Depende do contrato, da cobrança questionada e dos prazos aplicáveis. Envie a documentação para uma avaliação individual.</dd>
-        </div>
-        <div class="duvida revela">
-          <dt>Quanto tempo leva?</dt>
-          <dd>O tempo depende dos documentos, da instituição e do caminho escolhido. Pergunte à equipe sobre a etapa inicial e os próximos passos para o seu caso.</dd>
-        </div>
-        <div class="duvida revela">
-          <dt>Como começo?</dt>
-          <dd>Chame a NRT no <a href="https://wa.me/5511951381479" target="_blank" rel="noopener">WhatsApp (11) 95138-1479</a>, ligue no <a href="tel:08002020176">0800 2020 176</a> ou faça a <a href="#pre-analise">pré-análise</a> acima.</dd>
-        </div>
-      </dl>
+      <div class="duvidas__lado">
+        <h2 id="titulo-duvidas" class="titulo-secao">Dúvidas frequentes</h2>
+        <p>Não encontrou a sua? Ligue no <a href="tel:08002020176">0800 2020 176</a>, de segunda a sexta, das 9h às 18h.</p>
+      </div>
+      <div class="duvidas__lista">
+        <details class="duvida" open>
+          <summary>A análise inicial tem custo?</summary>
+          <div class="duvida__resposta"><p>Não. A análise inicial é sem custo e sem compromisso: você envia o contrato e a equipe apresenta o diagnóstico antes de qualquer decisão.</p></div>
+        </details>
+        <details class="duvida">
+          <summary>Quais contratos podem ser revisados?</summary>
+          <div class="duvida__resposta"><p>Financiamento de veículo e de imóvel, empréstimo pessoal, cheque especial, cartão de crédito, consignado, leasing e crédito empresarial, de pessoa física ou jurídica.</p></div>
+        </details>
+        <details class="duvida">
+          <summary>Taxa acima da média do Banco Central já é abusiva?</summary>
+          <div class="duvida__resposta"><p>Não por si só. A média divulgada pelo Banco Central é um parâmetro de comparação; o Superior Tribunal de Justiça exige que a abusividade seja demonstrada no caso concreto. Por isso cada contrato é analisado individualmente.</p></div>
+        </details>
+        <details class="duvida">
+          <summary>Devo parar de pagar as parcelas durante a revisão?</summary>
+          <div class="duvida__resposta"><p>Não altere os pagamentos por conta própria. A revisão não suspende automaticamente as obrigações do contrato, e o atraso gera juros de mora, pode levar à negativação e, nos contratos com garantia, à busca e apreensão do bem.</p></div>
+        </details>
+        <details class="duvida">
+          <summary>Contrato já quitado pode ser revisado?</summary>
+          <div class="duvida__resposta"><p>Depende do contrato, da cobrança questionada e dos prazos previstos em lei. Envie a documentação para uma avaliação individual.</p></div>
+        </details>
+        <details class="duvida">
+          <summary>Quanto tempo leva?</summary>
+          <div class="duvida__resposta"><p>Depende dos documentos, da instituição e do caminho escolhido. A mediação costuma ser mais rápida que um processo; a estimativa do seu caso vem junto com o diagnóstico.</p></div>
+        </details>
+        <details class="duvida">
+          <summary>Como começo?</summary>
+          <div class="duvida__resposta"><p>Chame a NRT no <a href="https://wa.me/5511951381479" target="_blank" rel="noopener">WhatsApp (11) 95138-1479</a>, ligue gratuitamente no <a href="tel:08002020176">0800 2020 176</a> ou faça a <a href="#pre-analise">pré-análise</a>.</p></div>
+        </details>
+      </div>
     </section>
 
-    <!-- CONTATO: o 0800 como tipo de exibição -->
+    <!-- CONTATO -->
     <section class="contato" id="contato" aria-labelledby="titulo-contato">
       <img class="contato__fundo" src="assets/img/fechamento.webp" alt="" width="2400" height="1100" loading="lazy">
-      <p class="contato__frase">Seu contrato merece uma conversa clara. Fale com a NRT para entender o próximo passo.</p>
+      <p class="contato__frase">Seu contrato merece uma conversa clara. Ligue de graça, de fixo ou celular.</p>
       <h2 id="titulo-contato" class="contato__titulo"><a class="contato__numero" href="tel:08002020176">0800 2020 176</a></h2>
       <div class="contato__rodape">
         <ul class="contato__canais">
           <li><span>WhatsApp</span><a href="https://wa.me/5511951381479?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20NRT%20e%20gostaria%20de%20revisar%20meu%20contrato." target="_blank" rel="noopener">(11) 95138-1479</a></li>
           <li><span>E-mail</span><a href="mailto:nrtmediacoes@gmail.com?subject=Revis%C3%A3o%20de%20contrato">nrtmediacoes@gmail.com</a></li>
+          <li><span>Atendimento</span><p>Segunda a sexta, das 9h às 18h</p></li>
         </ul>
-        <a class="botao" href="https://wa.me/5511951381479?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20NRT%20e%20gostaria%20de%20revisar%20meu%20contrato." target="_blank" rel="noopener">Iniciar conversa no WhatsApp</a>
+        <a class="botao" href="https://wa.me/5511951381479?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20NRT%20e%20gostaria%20de%20revisar%20meu%20contrato." target="_blank" rel="noopener">Enviar meu contrato</a>
       </div>
     </section>
   </main>
 
   <footer class="rodape">
-    <p class="rodape__aviso">A NRT Mediações realiza análise de contratos financeiros e mediação com instituições. Cada caso depende de seus documentos e não há garantia de resultado. Imagens de ambientação ilustrativas.</p>
-    <div class="rodape__linha">
-      <span>NRT Mediações · Ações revisionais</span>
-      <nav aria-label="Rodapé">
+    <div class="rodape__grade">
+      <div class="rodape__marca">
+        <img src="assets/img/logo-completo.webp" alt="NRT Mediações, ações revisionais" width="900" height="563" loading="lazy">
+      </div>
+      <div class="rodape__coluna">
+        <h2>Contato</h2>
+        <a href="tel:08002020176">0800 2020 176</a>
+        <a href="https://wa.me/5511951381479" target="_blank" rel="noopener">WhatsApp (11) 95138-1479</a>
+        <a href="mailto:nrtmediacoes@gmail.com">nrtmediacoes@gmail.com</a>
+      </div>
+      <div class="rodape__coluna">
+        <h2>Atendimento</h2>
+        <p>Segunda a sexta<br>das 9h às 18h</p>
+        <p>Análise inicial sem custo</p>
+      </div>
+      <nav class="rodape__coluna" aria-label="Rodapé">
+        <h2>Navegação</h2>
         <a href="#como-funciona">Como funciona</a>
         <a href="#contratos">Contratos</a>
-        <a href="#duvidas">Dúvidas</a>
+        <a href="#pre-analise">Pré-análise</a>
         <a href="privacidade.html">Privacidade</a>
       </nav>
-      <span>CNPJ 68.390.516/0001-23 · © 2026</span>
+    </div>
+    <div class="rodape__base">
+      <p>A NRT Mediações realiza análise de contratos financeiros e mediação com instituições. Cada caso depende dos seus documentos e não há garantia de resultado. Imagens de ambientação ilustrativas.</p>
+      <p translate="no">NRT Mediações · CNPJ 68.390.516/0001-23 · © 2026</p>
     </div>
   </footer>
 
-  <!-- Barra fixa do celular -->
   <div class="barra-celular" aria-label="Contato rápido">
     <a href="tel:08002020176">Ligar 0800</a>
     <a class="barra-celular__wpp" href="https://wa.me/5511951381479?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20NRT%20e%20gostaria%20de%20revisar%20meu%20contrato." target="_blank" rel="noopener">WhatsApp</a>
@@ -397,6 +449,7 @@
 
   <script type="importmap">{ "imports": { "three": "./assets/vendor/three/three.module.min.js" } }</script>
   <script type="module" src="assets/js/cena-balanca.js"></script>
+  <script src="assets/vendor/lenis/lenis.min.js" defer></script>
   <script src="assets/js/site.js" defer></script>
   <script src="assets/js/efeitos.js" defer></script>
 </body>

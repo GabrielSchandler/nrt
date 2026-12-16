@@ -1,11 +1,12 @@
-// NRT Mediações — comportamento do site (sem dependências).
+// NRT Mediações — comportamento essencial do site (sem dependências).
+// Menu, topo, notas do contrato e pré-análise. Efeitos visuais ficam em efeitos.js.
 (function () {
   "use strict";
 
   var WHATSAPP = "5511951381479";
   var reduzMovimento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  /* ---------- Topo: esconde ao descer, volta ao subir ---------- */
+  /* ---------- Topo: fica de vidro ao rolar, esconde ao descer, volta ao subir ---------- */
   var topo = document.querySelector(".topo");
   var menu = document.getElementById("menu");
   var botaoMenu = document.querySelector(".topo__abrir");
@@ -16,108 +17,110 @@
   function aoRolar() {
     var y = window.scrollY;
     var menuAberto = menu.classList.contains("is-aberto");
-    topo.classList.toggle("is-rolado", y > 40);
-    if (!menuAberto) topo.classList.toggle("is-escondido", y > ultimoY && y > 400);
-    if (barra && Math.abs(y - ultimoY) > 4) {
-      barra.classList.toggle("is-visivel", y > window.innerHeight * 0.6 && y < ultimoY);
-    }
+    topo.classList.toggle("is-rolado", y > 24);
+    document.documentElement.classList.toggle("rolou", y > 80);
+    if (!menuAberto && Math.abs(y - ultimoY) > 4) topo.classList.toggle("is-escondido", y > ultimoY && y > 480);
+    if (barra) barra.classList.toggle("is-visivel", y > window.innerHeight * 0.7);
     ultimoY = y;
     pedido = false;
   }
   window.addEventListener("scroll", function () {
     if (!pedido) { pedido = true; requestAnimationFrame(aoRolar); }
   }, { passive: true });
+  aoRolar();
+
+  // libera a entrada em sequência do texto da abertura (depois da vinheta, se houver)
+  setTimeout(function () { document.documentElement.classList.add("pronto"); }, document.documentElement.classList.contains("intro-pendente") ? 1150 : 120);
 
   function fecharMenu() {
     menu.classList.remove("is-aberto");
+    topo.classList.remove("menu-aberto");
     botaoMenu.setAttribute("aria-expanded", "false");
-    botaoMenu.textContent = "Menu";
+    botaoMenu.setAttribute("aria-label", "Abrir menu");
     document.body.style.overflow = "";
   }
   botaoMenu.addEventListener("click", function () {
-    var abrir = !menu.classList.contains("is-aberto");
-    if (!abrir) return fecharMenu();
+    if (menu.classList.contains("is-aberto")) return fecharMenu();
     menu.classList.add("is-aberto");
+    topo.classList.add("menu-aberto");
     botaoMenu.setAttribute("aria-expanded", "true");
-    botaoMenu.textContent = "Fechar";
+    botaoMenu.setAttribute("aria-label", "Fechar menu");
     document.body.style.overflow = "hidden";
   });
   menu.addEventListener("click", function (e) { if (e.target.closest("a")) fecharMenu(); });
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu.classList.contains("is-aberto")) fecharMenu(); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && menu.classList.contains("is-aberto")) { fecharMenu(); botaoMenu.focus(); }
+  });
+  window.addEventListener("resize", function () { if (window.innerWidth > 1024 && menu.classList.contains("is-aberto")) fecharMenu(); });
 
   /* ---------- Entradas ao rolar ---------- */
-  ["#titulo-processo", ".prancha__titulo", ".prancha__intro", ".contratos__cabeca", ".pre__texto", ".sobre__titulo", ".duvidas__titulo", ".contato__frase"]
-    .forEach(function (s) { var el = document.querySelector(s); if (el) el.classList.add("revela"); });
-  [".abertura__texto", ".fatos", ".notas--esq", ".notas--dir", ".escada__fotos", ".fileira"]
-    .forEach(function (s) { var el = document.querySelector(s); if (el) el.classList.add("entra-filho"); });
+  [".painel__lista", ".processo__intro", ".prancha__cabeca p", ".contratos__cabeca p", ".pre__texto > p", ".pre__garantias",
+   ".quiz", ".sobre__emblema", ".sobre__texto > p", ".sobre__valores", ".duvidas__lado p", ".duvida", ".contato__frase",
+   ".contato__canais", ".manifesto__base", ".etapa", ".modalidade", ".nota"]
+    .forEach(function (s) { document.querySelectorAll(s).forEach(function (el) { el.classList.add("revela"); }); });
+  // atraso escalonado dentro de cada grupo
+  document.querySelectorAll(".mosaico, .duvidas__lista, .notas").forEach(function (grupo) {
+    Array.prototype.forEach.call(grupo.children, function (filho, i) {
+      var alvo = filho.classList.contains("revela") ? filho : filho.querySelector(".revela");
+      if (alvo) alvo.style.transitionDelay = (i * 70) + "ms";
+    });
+  });
 
-  if ("IntersectionObserver" in window) {
+  if ("IntersectionObserver" in window && !reduzMovimento) {
     var observador = new IntersectionObserver(function (entradas) {
       entradas.forEach(function (en) {
         if (en.isIntersecting) { en.target.classList.add("is-visivel"); observador.unobserve(en.target); }
       });
-    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
-    document.querySelectorAll(".revela, .entra-filho").forEach(function (el) { observador.observe(el); });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.06 });
+    document.querySelectorAll(".revela").forEach(function (el) { observador.observe(el); });
   } else {
-    document.querySelectorAll(".revela, .entra-filho").forEach(function (el) { el.classList.add("is-visivel"); });
+    document.querySelectorAll(".revela").forEach(function (el) { el.classList.add("is-visivel"); });
   }
 
-  /* ---------- Escada: cada linha acende ao passar do meio da tela ---------- */
-  var linhas = document.querySelectorAll(".escada__linha");
-  function acender() {
-    var limite = window.innerHeight * 0.62;
-    linhas.forEach(function (l) {
-      l.classList.toggle("is-acesa", reduzMovimento || l.getBoundingClientRect().top < limite);
-    });
-  }
-  if (linhas.length) {
-    acender();
-    window.addEventListener("scroll", function () { requestAnimationFrame(acender); }, { passive: true });
-  }
-
-  /* ---------- Fileira: arrastar com o mouse (toque e trackpad já são nativos) ---------- */
-  var fileira = document.querySelector(".fileira");
-  if (fileira) {
-    var arrastando = false, inicioX = 0, inicioScroll = 0, moveu = false;
-    fileira.addEventListener("pointerdown", function (e) {
-      if (e.pointerType !== "mouse") return;
-      arrastando = true; moveu = false;
-      inicioX = e.clientX; inicioScroll = fileira.scrollLeft;
-    });
-    window.addEventListener("pointermove", function (e) {
-      if (!arrastando) return;
-      var dx = e.clientX - inicioX;
-      if (Math.abs(dx) > 4) { moveu = true; fileira.classList.add("is-arrastando"); }
-      fileira.scrollLeft = inicioScroll - dx;
-    });
-    window.addEventListener("pointerup", function () {
-      if (!arrastando) return;
-      arrastando = false;
-      fileira.classList.remove("is-arrastando");
-    });
-    fileira.addEventListener("click", function (e) { if (moveu) { e.preventDefault(); moveu = false; } }, true);
+  /* ---------- Carrossel de contratos no celular: pontos de posição ---------- */
+  var mosaico = document.querySelector(".mosaico");
+  var pontos = document.querySelector(".mosaico__pontos");
+  if (mosaico && pontos) {
+    var cartoes = mosaico.querySelectorAll(".modalidade");
+    cartoes.forEach(function () { pontos.appendChild(document.createElement("span")); });
+    var marcar = function () {
+      var largura = cartoes[0].getBoundingClientRect().width + 12;
+      var atual = Math.round(mosaico.scrollLeft / largura);
+      Array.prototype.forEach.call(pontos.children, function (p, i) { p.classList.toggle("is-atual", i === atual); });
+    };
+    mosaico.addEventListener("scroll", function () { requestAnimationFrame(marcar); }, { passive: true });
+    marcar();
   }
 
   /* ---------- Prancha: nota acende a linha do contrato ---------- */
   var contrato = document.querySelector(".contrato");
   var notas = document.querySelectorAll(".nota");
   function focar(alvoItem, nota) {
-    notas.forEach(function (n) { n.classList.toggle("is-ativa", n === nota); });
+    notas.forEach(function (n) { n.classList.toggle("is-ativa", n === nota); n.setAttribute("aria-pressed", n === nota ? "true" : "false"); });
     if (!alvoItem) { contrato.classList.remove("tem-foco"); return; }
     contrato.classList.add("tem-foco");
     contrato.querySelectorAll("[data-item]").forEach(function (l) {
       l.classList.toggle("is-destaque", l.getAttribute("data-item") === alvoItem);
     });
   }
+  var ponteiroFino = window.matchMedia("(hover: hover)").matches;
   notas.forEach(function (n) {
     var item = n.getAttribute("data-alvo");
-    n.addEventListener("mouseenter", function () { focar(item, n); });
-    n.addEventListener("mouseleave", function () { focar(null); });
+    n.setAttribute("aria-pressed", "false");
+    if (ponteiroFino) {
+      n.addEventListener("mouseenter", function () { focar(item, n); });
+      n.addEventListener("mouseleave", function () { focar(null); });
+    }
     n.addEventListener("focus", function () { focar(item, n); });
     n.addEventListener("blur", function () { focar(null); });
     n.addEventListener("click", function () {
       var ativa = n.classList.contains("is-ativa") && contrato.classList.contains("tem-foco");
       focar(ativa ? null : item, ativa ? null : n);
+      // no celular o contrato fica acima das notas: leva a pessoa até a linha acesa
+      if (!ativa && !ponteiroFino) {
+        var linha = contrato.querySelector(".is-destaque");
+        if (linha) linha.scrollIntoView({ block: "center", behavior: reduzMovimento ? "auto" : "smooth" });
+      }
     });
   });
 
@@ -126,11 +129,11 @@
   if (!quiz) return;
 
   var TIPOS = [
-    { valor: "veiculo", rotulo: "Financiamento de veículo" },
-    { valor: "imovel", rotulo: "Financiamento de imóvel" },
-    { valor: "emprestimo", rotulo: "Empréstimo pessoal ou cartão" },
-    { valor: "consignado", rotulo: "Consignado" },
-    { valor: "empresa", rotulo: "Crédito para empresa" }
+    { valor: "veiculo", rotulo: "Financiamento de veículo", icone: "carro" },
+    { valor: "imovel", rotulo: "Financiamento de imóvel", icone: "casa" },
+    { valor: "emprestimo", rotulo: "Empréstimo pessoal ou cartão", icone: "cartao" },
+    { valor: "consignado", rotulo: "Consignado", icone: "carteira" },
+    { valor: "empresa", rotulo: "Crédito para empresa", icone: "empresa" }
   ];
   var PERGUNTAS = [
     { chave: "nome", pergunta: "Como podemos chamar você?", tipo: "texto", dica: "Seu nome" },
@@ -178,12 +181,12 @@
       '<div class="quiz__corpo"><p class="quiz__pergunta" id="quiz-pergunta">' + p.pergunta + "</p>";
     if (p.tipo === "opcoes") {
       html += '<div class="quiz__opcoes" role="group" aria-labelledby="quiz-pergunta">' + p.opcoes.map(function (o) {
-        return '<button type="button" class="quiz__opcao' + (valor === o.valor ? " is-escolhida" : "") + '" data-valor="' + o.valor + '">' + o.rotulo + "</button>";
+        return '<button type="button" class="quiz__opcao' + (valor === o.valor ? " is-escolhida" : "") + '" data-valor="' + o.valor + '">' + (o.icone ? '<img src="assets/img/icone-' + o.icone + '.webp" alt="" width="40" height="40">' : "") + "<span>" + o.rotulo + "</span></button>";
       }).join("") + "</div>";
     } else {
       var numerico = p.tipo !== "texto";
       html += '<label class="quiz__campo">' + (p.tipo === "moeda" ? '<span class="quiz__prefixo">R$</span>' : "") +
-        '<input class="quiz__entrada" aria-labelledby="quiz-pergunta" type="text" ' +
+        '<input class="quiz__entrada" name="' + p.chave + '" aria-labelledby="quiz-pergunta" type="text" spellcheck="false" ' +
         (numerico ? 'inputmode="' + (p.tipo === "moeda" ? "decimal" : "numeric") + '" ' : 'autocomplete="' + (p.chave === "nome" ? "given-name" : "off") + '" ') +
         'placeholder="' + p.dica + '" value="' + escapar(valor) + '"></label><p class="quiz__erro" role="alert"></p>';
     }

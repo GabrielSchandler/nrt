@@ -5,13 +5,18 @@
 // Sem WebGL (ou se algo falhar) nada muda: o CSS continua mostrando a foto da balança.
 
 import * as THREE from "three";
+import { EffectComposer } from "../vendor/three/addons/postprocessing/EffectComposer.js";
+import { RenderPass } from "../vendor/three/addons/postprocessing/RenderPass.js";
+import { UnrealBloomPass } from "../vendor/three/addons/postprocessing/UnrealBloomPass.js";
+import { OutputPass } from "../vendor/three/addons/postprocessing/OutputPass.js";
 import { RoomEnvironment } from "../vendor/three/addons/environments/RoomEnvironment.js";
 
 const raiz = document.documentElement;
 const secao = document.querySelector(".abertura");
 const palco = document.querySelector(".abertura__palco");
 const canvas = document.querySelector(".abertura__cena");
-const medidor = document.querySelector(".equilibrio");
+const medidor = document.querySelector(".leitura");
+const graus = document.querySelector(".leitura__graus");
 
 const mqReduz = matchMedia("(prefers-reduced-motion: reduce)");
 const mqCelular = matchMedia("(max-width: 720px)");
@@ -306,17 +311,72 @@ function iniciar() {
   }));
   cena.add(poeira);
 
+  // mostrador no chão: anéis graduados que giram devagar e acendem com o equilíbrio
+  function texturaMostrador() {
+    const c = document.createElement("canvas");
+    c.width = c.height = 1024;
+    const g = c.getContext("2d");
+    g.translate(512, 512);
+    g.strokeStyle = "rgba(255,220,150,1)";
+    g.fillStyle = "rgba(255,220,150,1)";
+    g.lineWidth = 3;
+    g.beginPath(); g.arc(0, 0, 470, 0, Math.PI * 2); g.stroke();
+    g.lineWidth = 1.5;
+    g.beginPath(); g.arc(0, 0, 400, 0, Math.PI * 2); g.stroke();
+    for (let i = 0; i < 120; i++) {
+      const ang = (i / 120) * Math.PI * 2;
+      const maior = i % 10 === 0;
+      const r1 = maior ? 410 : 440, r2 = 462;
+      g.lineWidth = maior ? 4 : 1.6;
+      g.beginPath();
+      g.moveTo(Math.cos(ang) * r1, Math.sin(ang) * r1);
+      g.lineTo(Math.cos(ang) * r2, Math.sin(ang) * r2);
+      g.stroke();
+    }
+    for (let i = 0; i < 4; i++) {
+      const ang = (i / 4) * Math.PI * 2;
+      g.beginPath(); g.arc(Math.cos(ang) * 490, Math.sin(ang) * 490, 9, 0, Math.PI * 2); g.fill();
+    }
+    const t = new THREE.CanvasTexture(c);
+    t.anisotropy = 4;
+    return t;
+  }
+  const matMostrador = new THREE.MeshBasicMaterial({
+    map: texturaMostrador(), color: 0xffd89a, transparent: true, opacity: 0.2,
+    blending: THREE.AdditiveBlending, depthWrite: false,
+  });
+  const mostradorChao = new THREE.Mesh(new THREE.PlaneGeometry(4.4, 4.4), matMostrador);
+  mostradorChao.rotation.x = -Math.PI / 2;
+  mostradorChao.position.y = -0.235;
+  cena.add(mostradorChao);
+  const anelInterno = new THREE.Mesh(
+    new THREE.RingGeometry(1.5, 1.52, 128),
+    new THREE.MeshBasicMaterial({ color: 0xffd89a, transparent: true, opacity: 0.25, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide })
+  );
+  anelInterno.rotation.x = -Math.PI / 2;
+  anelInterno.position.y = -0.234;
+  cena.add(anelInterno);
+
+  /* ---------------- pós-processamento: brilho dourado nas arestas e anti-serrilhado ---------------- */
+  const alvoRender = new THREE.WebGLRenderTarget(1, 1, { type: THREE.HalfFloatType, samples: 4 });
+  const composer = new EffectComposer(renderer, alvoRender);
+  composer.addPass(new RenderPass(cena, camera));
+  const brilho = new UnrealBloomPass(new THREE.Vector2(1, 1), celular ? 0.2 : 0.26, 0.5, 0.9);
+  composer.addPass(brilho);
+  composer.addPass(new OutputPass());
+
   /* ---------------- tamanho e enquadramento ---------------- */
   let L = 1, A = 1, retratoAtual = false;
   function dimensionar() {
     L = palco.clientWidth;
     A = palco.clientHeight;
     renderer.setSize(L, A, false);
+    composer.setSize(L, A);
     camera.aspect = L / A;
     const retrato = L / A < 0.9;
     retratoAtual = retrato;
     // a balança ocupa a metade direita no computador e a parte de baixo no celular
-    if (retrato) camera.setViewOffset(L, A, 0, -A * 0.27, L, A);
+    if (retrato) camera.setViewOffset(L, A, 0, -A * (L > 700 ? 0.3 : 0.27), L, A);
     else camera.setViewOffset(L, A, -L * 0.25, 0, L, A);
     camera.fov = retrato ? 40 : 30;
     camera.updateProjectionMatrix();
@@ -325,7 +385,10 @@ function iniciar() {
 
   /* ---------------- física do equilíbrio ---------------- */
   const PENDOR = 0.27;
-  let angulo = PENDOR, velocidade = 0;
+  // começa balançando, como se tivesse acabado de ser posta na mesa
+  let angulo = PENDOR, velocidade = mqReduz.matches ? 0 : -1.6;
+  const inicio = performance.now();
+  const DURACAO_ENTRADA = 2400;
   let progresso = mqReduz.matches ? 1 : 0;
   let px = 0, py = 0, pxSuave = 0, pySuave = 0;
 
@@ -358,12 +421,12 @@ function iniciar() {
     somaDt += dt; amostras++;
     if (amostras === 90 && somaDt / amostras > 1 / 40) {
       economico = true;
+      brilho.enabled = false;
       renderer.setPixelRatio(1);
       renderer.shadowMap.type = THREE.PCFShadowMap;
       dimensionar();
     }
   }
-  window.__cenaNRT = { get angulo() { return angulo; }, get progresso() { return progresso; }, get quadros() { return quadros; }, get rodando() { return rodando; } };
   let rodando = false, visivel = true, idQuadro = 0;
 
   function desenhar() {
@@ -375,6 +438,8 @@ function iniciar() {
 
     progresso = aproximar(progresso, lerProgresso(), 1 - Math.exp(-dt * 7));
     const e = suave(progresso);
+    // entrada: a câmera chega de longe e as luzes acendem
+    const ent = mqReduz.matches ? 1 : 1 - Math.pow(1 - limitar((agora - inicio) / DURACAO_ENTRADA), 3);
 
     // mola amortecida em direção ao alvo; perto do fim fica só um respiro
     const alvo = PENDOR * (1 - e) + (mqReduz.matches ? 0 : Math.sin(t * 0.9) * 0.012 * e);
@@ -397,14 +462,19 @@ function iniciar() {
     const k = 1 - Math.exp(-dt * 3);
     pxSuave = aproximar(pxSuave, px, k);
     pySuave = aproximar(pySuave, py, k);
-    const orbita = 0.32 - e * 0.42 + pxSuave * 0.12;
-    const dist = (retratoAtual ? 17 : 12.4) - e * 0.8;
-    camera.position.set(Math.sin(orbita) * dist, 3.1 + e * 0.1 - pySuave * 0.35, Math.cos(orbita) * dist);
+    const orbita = 0.32 - e * 0.42 + pxSuave * 0.12 + (1 - ent) * 0.55;
+    const dist = (retratoAtual ? 17 : 12.4) - e * 0.8 + (1 - ent) * 6;
+    camera.position.set(Math.sin(orbita) * dist, 3.1 + e * 0.1 - pySuave * 0.35 + (1 - ent) * 2.2, Math.cos(orbita) * dist);
     camera.lookAt(alvoCamera);
 
     // a luz fica mais quente e intensa quando a balança se equilibra
-    holofote.intensity = 300 + e * 170;
-    feixeMat.uniforms.uForca.value = 0.08 + e * 0.07;
+    holofote.intensity = (300 + e * 170) * ent;
+    feixeMat.uniforms.uForca.value = (0.08 + e * 0.07) * ent;
+    preenchimento.intensity = 7 * ent;
+    mostradorChao.rotation.z = t * 0.06;
+    anelInterno.rotation.z = -t * 0.12;
+    matMostrador.opacity = (0.16 + e * 0.5) * ent;
+    anelInterno.material.opacity = (0.15 + e * 0.45) * ent;
 
     // poeira subindo devagar
     const p = geoPoeira.attributes.position.array;
@@ -415,13 +485,17 @@ function iniciar() {
     }
     geoPoeira.attributes.position.needsUpdate = true;
 
-    renderer.render(cena, camera);
+    composer.render();
     quadros++;
 
     if (medidor) {
       const pct = Math.round(100 - Math.abs(angulo) / PENDOR * 100);
       medidor.style.setProperty("--nivel", limitar(pct / 100).toFixed(3));
       medidor.dataset.estado = pct >= 97 ? "ok" : "";
+      if (graus) {
+        const texto = (Math.abs(angulo) * 180 / Math.PI).toFixed(1).replace(".", ",") + "°";
+        if (graus.textContent !== texto) graus.textContent = texto;
+      }
     }
   }
 

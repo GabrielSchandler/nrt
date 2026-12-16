@@ -8,12 +8,27 @@ Para ver a cena 3D, execute `python -m http.server 4174` nesta pasta e acesse `h
 
 ## Verificação local
 
-A página principal foi inspecionada em 1440, 768 e 390 px; a página de privacidade, em 1440 e 390 px. As capturas e os relatórios estão em `.taste-skill/inspect/` e `.taste-skill/inspect-privacidade/`. O menu mobile e a pré-análise foram testados no navegador até a geração do resumo e do link para o WhatsApp; nenhuma mensagem foi enviada.
+Em 16/12/2026 a página passou por uma bateria automática num Chrome real (via DevTools Protocol), em 1440 e 390 px: cena 3D, ícones, menu do celular, áreas de toque de 44 px, ausência de rolagem horizontal, pré-análise completa até o link do WhatsApp e console sem erros. Layouts de 1024 e 768 px conferidos por captura. As capturas antigas do inspetor de design ficam em `.taste-skill/`.
+
+## Design (v3, "instrumento de aferição", 16/12/2026)
+
+O site se comporta como um instrumento de precisão que calibra um contrato. Paleta: abismo `#010C1E`, marinho `#021B3A`, aço `#0B2547`, ouro `#D9B566`, ouro vivo `#F2D48C`, marfim `#F3EFE7`. Tipos: EB Garamond (títulos) e Montserrat (texto). Tudo num só arquivo, `assets/css/estilo.css`.
+
+- `assets/js/cena-balanca.js` — balança 3D (Three.js) com holofote, feixe de luz visível, sombras, brilho dourado (bloom), poeira no feixe; equilibra-se com a rolagem, mostra a inclinação ao vivo em graus e reduz a qualidade sozinha em aparelho fraco.
+- `assets/js/efeitos.js` — rolagem suave (Lenis, só mouse/trackpad), luz que segue o cursor, títulos que sobem palavra por palavra, cartões com borda que acende sob o cursor e relevo 3D, botões magnéticos, paralaxe nas fotos, linha das etapas com contador, contrato que se ergue sobre a mesa, lema que se enche de ouro.
+- `assets/js/site.js` — menu, topo de vidro, notas do contrato, carrossel no celular e pré-análise.
+- `assets/img/icone-*.webp` — 8 ícones 3D (ouro e esmalte marinho) gerados com IA em fundo verde e recortados; originais em `assets/img/bruto/icones/`. Flutuam com sombra que acompanha o movimento, entram com efeito de mola e giram em 3D sob o cursor. Aparecem no painel de resumo, nos cartões de contrato e nas opções da pré-análise.
+- Entrada da abertura: a câmera chega de longe enquanto o holofote acende, a balança balança e um mostrador graduado gira no chão, acendendo quando ela se equilibra. O texto entra em sequência e um indicador convida a rolar.
+- Tudo respeita `prefers-reduced-motion`; sem JavaScript ou sem WebGL a página continua completa (foto da balança no lugar da cena).
+
+## Skills de UI/UX instaladas
+
+Em `.claude/skills/`, a partir do artigo da Snyk sobre skills para engenheiros de UI/UX. Origem, commit e o que foi deixado de fora estão em `.claude/skills/FONTES.md`. Usadas nesta versão: `frontend-design` (direção e plano antes do código), `ui-ux-pro-max` (sistema de design para serviço jurídico-financeiro), `web-design-guidelines` (auditoria Vercel) e as diretrizes de acessibilidade do AccessLint.
 
 ## Conteúdo e funcionamento
 
-- Abertura com proposta de valor, WhatsApp e 0800.
-- Balança 3D da marca, iluminada e ligada à rolagem, com foto alternativa para WebGL indisponível, movimento reduzido e economia de dados. O 3D usa Three.js local, com licença em `assets/vendor/three/LICENSE`.
+- Abertura com proposta de valor, WhatsApp, pré-análise e selos das condições (análise sem custo, horário, 0800).
+- Balança 3D da marca, iluminada e ligada à rolagem, com foto alternativa para WebGL indisponível e movimento reduzido. O 3D usa Three.js local, com licença em `assets/vendor/three/LICENSE`; a rolagem suave usa Lenis local (`assets/vendor/lenis/`).
 - Etapas de análise e mediação, contrato ilustrativo com itens interativos, modalidades de crédito e dúvidas frequentes.
 - Pré-análise guiada: as respostas permanecem no navegador até o visitante optar por abrir a mensagem no WhatsApp. A soma exibida é informativa e não representa economia ou cobrança indevida.
 - Página de privacidade em versão demonstrativa; deve ser validada com a operação real da NRT antes da publicação.
@@ -31,7 +46,7 @@ As fontes de pesquisa, os limites de verificação e a estratégia estão em `RE
 ## Confirmar antes de publicar
 
 1. Modalidades de contrato atendidas, abrangência geográfica e prazos da análise.
-2. Condições de cobrança da análise inicial, horários de atendimento, funcionamento do 0800 e eventual fluxo com advogados habilitados. Esses dados ainda não foram confirmados no briefing disponível.
+2. **Confirmado pelo cliente em 15/12/2026:** análise inicial sem custo; atendimento de segunda a sexta, das 9h às 18h; o 0800 recebe ligações de fixo e celular.
 3. Política de privacidade operacional, incluindo documentos recebidos, compartilhamento e retenção.
 4. Domínio definitivo para `canonical`, `og:image` com URL absoluta e ferramentas de medição, se desejadas.
 5. Fotos, casos e avaliações próprios para reforçar a prova de confiança sem inventar resultados.
