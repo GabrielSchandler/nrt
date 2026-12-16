@@ -854,7 +854,7 @@ html.lenis, html.lenis body { height: auto; }
 .contato__canais li { padding-top: 10px; padding-bottom: 8px; }
 @media (max-width: 760px) {
   .rodape__coluna a { min-height: 44px; }
-  .duvidas__lado p a, .duvida__resposta a { display: inline-block; padding: 10px 0; margin: -10px 0; }
+  .duvidas__lado p a, .duvida__resposta a, .compromissos__lista a { display: inline-block; padding: 10px 0; margin: -10px 0; }
 }
 
 /* ============ Imagens das etapas, do "sobre" e da pré-análise (16/12/2026) ============ */
