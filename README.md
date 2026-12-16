@@ -4,7 +4,7 @@ Site estático em português brasileiro para a NRT Mediações. O projeto usa a 
 
 ## Abrir
 
-Abra `index.html` no navegador. Para uma prévia por servidor local, execute `python -m http.server 4174` nesta pasta e acesse `http://127.0.0.1:4174/`. Não há build nem instalação obrigatória. O projeto não foi publicado.
+Para ver a cena 3D, execute `python -m http.server 4174` nesta pasta e acesse `http://127.0.0.1:4174/`. Ao abrir `index.html` diretamente, o navegador pode bloquear módulos locais; a foto estática da balança assume a abertura. Não há build nem instalação obrigatória. O projeto não foi publicado.
 
 ## Verificação local
 
@@ -13,6 +13,7 @@ A página principal foi inspecionada em 1440, 768 e 390 px; a página de privaci
 ## Conteúdo e funcionamento
 
 - Abertura com proposta de valor, WhatsApp e 0800.
+- Balança 3D da marca, iluminada e ligada à rolagem, com foto alternativa para WebGL indisponível, movimento reduzido e economia de dados. O 3D usa Three.js local, com licença em `assets/vendor/three/LICENSE`.
 - Etapas de análise e mediação, contrato ilustrativo com itens interativos, modalidades de crédito e dúvidas frequentes.
 - Pré-análise guiada: as respostas permanecem no navegador até o visitante optar por abrir a mensagem no WhatsApp. A soma exibida é informativa e não representa economia ou cobrança indevida.
 - Página de privacidade em versão demonstrativa; deve ser validada com a operação real da NRT antes da publicação.
@@ -30,7 +31,7 @@ As fontes de pesquisa, os limites de verificação e a estratégia estão em `RE
 ## Confirmar antes de publicar
 
 1. Modalidades de contrato atendidas, abrangência geográfica e prazos da análise.
-2. Confirmado em 15/12/2026: análise inicial sem custo; atendimento de segunda a sexta, das 9h às 18h; o 0800 recebe ligações de fixo e celular. Ações judiciais seguem com advogados parceiros (como na GRS), mas isso **não** aparece no site, por decisão do cliente; só a política de privacidade cita o compartilhamento com profissional jurídico, porque a LGPD exige informar destinatários.
+2. Condições de cobrança da análise inicial, horários de atendimento, funcionamento do 0800 e eventual fluxo com advogados habilitados. Esses dados ainda não foram confirmados no briefing disponível.
 3. Política de privacidade operacional, incluindo documentos recebidos, compartilhamento e retenção.
 4. Domínio definitivo para `canonical`, `og:image` com URL absoluta e ferramentas de medição, se desejadas.
 5. Fotos, casos e avaliações próprios para reforçar a prova de confiança sem inventar resultados.

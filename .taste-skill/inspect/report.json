@@ -1,6 +1,6 @@
 {
- "url": "index.html",
- "at": "2026-12-16T00:21:02.134Z",
+ "url": "http://127.0.0.1:4174/",
+ "at": "2026-12-16T00:45:04.652Z",
  "allow": [],
  "viewports": [
   {
@@ -9,24 +9,24 @@
    "load": "load",
    "screens": 12,
    "filled": [
-    0.43,
-    0.24,
-    0.27,
-    0.28,
-    0.38,
-    0.93,
+    0.88,
     0.69,
-    0.39,
+    0.32,
+    0.28,
+    0.28,
+    0.46,
     0.8,
-    0.23,
-    0.24,
-    0.87
+    0.78,
+    0.42,
+    0.78,
+    0.17,
+    0.26
    ],
    "motion": {
-    "elements": 42,
+    "elements": 55,
     "css": 3,
-    "transitions": 39,
-    "scripted": 0,
+    "transitions": 51,
+    "scripted": 1,
     "videos": 0,
     "playingVideos": 0
    },
@@ -36,14 +36,14 @@
      "h": 900
     },
     "page": {
-     "height": 11392,
-     "screens": 12.7,
-     "words": 1160,
+     "height": 12031,
+     "screens": 13.4,
+     "words": 1117,
      "img": 9,
      "video": 0,
-     "canvas": 0,
+     "canvas": 1,
      "svg": 0,
-     "sections": 9,
+     "sections": 10,
      "horizontalOverflow": 0,
      "overflowCulprits": [],
      "uiFragments": 1,
@@ -82,8 +82,8 @@
      "mono": false,
      "align": "left",
      "position": "left",
-     "widthRatio": 0.5,
-     "top": 273,
+     "widthRatio": 0.49,
+     "top": 258,
      "tag": "h1",
      "kind": "heading"
     },
@@ -111,8 +111,8 @@
       "mono": false,
       "align": "left",
       "position": "left",
-      "widthRatio": 0.5,
-      "top": 273,
+      "widthRatio": 0.49,
+      "top": 258,
       "tag": "h1",
       "kind": "heading"
      },
@@ -133,7 +133,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.15,
-      "top": 914,
+      "top": 1603,
       "tag": "a",
       "kind": "statement"
      },
@@ -154,14 +154,14 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.26,
-      "top": 918,
+      "top": 1607,
       "tag": "strong",
       "kind": "statement"
      },
      {
-      "text": "Análise inicial sem custo",
-      "words": 4,
-      "chars": 25,
+      "text": "Análise individual",
+      "words": 2,
+      "chars": 18,
       "lines": 1,
       "size": 34.6,
       "vw": 2.4,
@@ -175,14 +175,14 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.26,
-      "top": 918,
+      "top": 1607,
       "tag": "strong",
       "kind": "statement"
      },
      {
-      "text": "Do contrato ao acordo",
+      "text": "Do contrato à negociação",
       "words": 4,
-      "chars": 21,
+      "chars": 24,
       "lines": 1,
       "size": 66.2,
       "vw": 4.6,
@@ -196,7 +196,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.61,
-      "top": 1247,
+      "top": 1936,
       "tag": "h2",
       "kind": "heading"
      },
@@ -217,7 +217,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.43,
-      "top": 1378,
+      "top": 2067,
       "tag": "p",
       "kind": "statement"
      },
@@ -238,7 +238,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.43,
-      "top": 1854,
+      "top": 2543,
       "tag": "p",
       "kind": "statement"
      },
@@ -259,14 +259,14 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.43,
-      "top": 2302,
+      "top": 2991,
       "tag": "p",
       "kind": "statement"
      },
      {
-      "text": "Se não houver acordo, seguimos com você.",
-      "words": 7,
-      "chars": 40,
+      "text": "Se não houver acordo, avalie os próximos passos.",
+      "words": 8,
+      "chars": 48,
       "lines": 1,
       "size": 34.6,
       "vw": 2.4,
@@ -280,7 +280,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.68,
-      "top": 2751,
+      "top": 3440,
       "tag": "p",
       "kind": "statement"
      },
@@ -301,7 +301,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.32,
-      "top": 3367,
+      "top": 4056,
       "tag": "h2",
       "kind": "heading"
      },
@@ -322,7 +322,7 @@
       "align": "right",
       "position": "left",
       "widthRatio": 0.23,
-      "top": 3724,
+      "top": 4413,
       "tag": "strong",
       "kind": "statement"
      },
@@ -343,7 +343,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.23,
-      "top": 3724,
+      "top": 4413,
       "tag": "strong",
       "kind": "statement"
      },
@@ -364,7 +364,7 @@
       "align": "right",
       "position": "left",
       "widthRatio": 0.23,
-      "top": 3887,
+      "top": 4576,
       "tag": "strong",
       "kind": "statement"
      },
@@ -385,7 +385,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.23,
-      "top": 3887,
+      "top": 4576,
       "tag": "strong",
       "kind": "statement"
      },
@@ -406,7 +406,7 @@
       "align": "right",
       "position": "left",
       "widthRatio": 0.23,
-      "top": 4050,
+      "top": 4739,
       "tag": "strong",
       "kind": "statement"
      },
@@ -427,7 +427,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.23,
-      "top": 4050,
+      "top": 4739,
       "tag": "strong",
       "kind": "statement"
      },
@@ -448,7 +448,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.67,
-      "top": 4746,
+      "top": 5435,
       "tag": "p",
       "kind": "statement"
      },
@@ -469,7 +469,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.43,
-      "top": 5642,
+      "top": 6331,
       "tag": "h2",
       "kind": "heading"
      },
@@ -490,7 +490,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.25,
-      "top": 5801,
+      "top": 6490,
       "tag": "h3",
       "kind": "heading"
      },
@@ -511,7 +511,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.25,
-      "top": 5801,
+      "top": 6490,
       "tag": "h3",
       "kind": "heading"
      },
@@ -532,7 +532,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.25,
-      "top": 5801,
+      "top": 6490,
       "tag": "h3",
       "kind": "heading"
      },
@@ -553,7 +553,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.25,
-      "top": 5801,
+      "top": 6490,
       "tag": "h3",
       "kind": "heading"
      },
@@ -574,7 +574,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.34,
-      "top": 6108,
+      "top": 6797,
       "tag": "h3",
       "kind": "heading"
      },
@@ -595,7 +595,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.3,
-      "top": 6648,
+      "top": 7337,
       "tag": "h2",
       "kind": "heading"
      },
@@ -616,7 +616,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.38,
-      "top": 6735,
+      "top": 7424,
       "tag": "p",
       "kind": "statement"
      },
@@ -637,7 +637,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.34,
-      "top": 7364,
+      "top": 8053,
       "tag": "h2",
       "kind": "heading"
      },
@@ -658,7 +658,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.25,
-      "top": 7372,
+      "top": 8061,
       "tag": "h3",
       "kind": "heading"
      },
@@ -679,7 +679,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.25,
-      "top": 7614,
+      "top": 8303,
       "tag": "h3",
       "kind": "heading"
      },
@@ -700,7 +700,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.82,
-      "top": 8444,
+      "top": 9133,
       "tag": "h2",
       "kind": "heading"
      },
@@ -721,14 +721,14 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.44,
-      "top": 8554,
+      "top": 9243,
       "tag": "dt",
       "kind": "heading"
      },
      {
-      "text": "A análise inicial tem custo?",
+      "text": "Como funciona a análise inicial?",
       "words": 5,
-      "chars": 28,
+      "chars": 32,
       "lines": 1,
       "size": 34.6,
       "vw": 2.4,
@@ -742,7 +742,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.44,
-      "top": 8755,
+      "top": 9444,
       "tag": "dt",
       "kind": "heading"
      },
@@ -763,7 +763,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.44,
-      "top": 8928,
+      "top": 9644,
       "tag": "dt",
       "kind": "heading"
      },
@@ -784,7 +784,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.44,
-      "top": 9156,
+      "top": 9872,
       "tag": "dt",
       "kind": "heading"
      },
@@ -805,7 +805,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.44,
-      "top": 9384,
+      "top": 10100,
       "tag": "dt",
       "kind": "heading"
      },
@@ -826,7 +826,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.44,
-      "top": 9558,
+      "top": 10274,
       "tag": "dt",
       "kind": "heading"
      },
@@ -847,7 +847,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.44,
-      "top": 9731,
+      "top": 10447,
       "tag": "dt",
       "kind": "heading"
      },
@@ -868,7 +868,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 10647,
+      "top": 11308,
       "tag": "h2",
       "kind": "heading"
      }
@@ -879,7 +879,7 @@
      "over2Lines": 0,
      "statements": 15,
      "centered": 0,
-     "medianWords": 4,
+     "medianWords": 3,
      "mixedFontHeadings": 0
     },
     "type": {
@@ -915,7 +915,7 @@
       "tracking": 0,
       "contrast": 15
      },
-     "measureChars": 71,
+     "measureChars": 53,
      "max": {
       "size": 181.4,
       "vw": 12.6,
@@ -945,8 +945,17 @@
      "dark": true,
      "sectionBgs": [
       {
+       "color": "#021b3a",
+       "top": 0,
+       "hsl": {
+        "h": 213,
+        "s": 0.93,
+        "l": 0.12
+       }
+      },
+      {
        "color": "#01142c",
-       "top": 4542,
+       "top": 5231,
        "hsl": {
         "h": 213,
         "s": 0.96,
@@ -955,7 +964,7 @@
       },
       {
        "color": "#0a2649",
-       "top": 7308,
+       "top": 7997,
        "hsl": {
         "h": 213,
         "s": 0.76,
@@ -966,11 +975,11 @@
      "textColors": [
       {
        "color": "#f2efe9",
-       "share": 0.64
+       "share": 0.63
       },
       {
        "color": "#c3cbd8",
-       "share": 0.21
+       "share": 0.2
       },
       {
        "color": "#1b2433",
@@ -1026,7 +1035,7 @@
      "blurred": 0,
      "roundedBoxes": 1,
      "boxRadius": 99,
-     "squareMedia": 7,
+     "squareMedia": 8,
      "roundedMedia": 0,
      "mediaRadius": 0,
      "textShadow": 0,
@@ -1034,8 +1043,12 @@
     },
     "heroMedia": [
      {
+      "type": "canvas",
+      "ratio": 1
+     },
+     {
       "type": "img",
-      "ratio": 0.24
+      "ratio": 0.49
      }
     ],
     "nav": {
@@ -1058,24 +1071,24 @@
    "load": "load",
    "screens": 12,
    "filled": [
-    0.47,
-    0.49,
-    0.51,
-    0.52,
+    0.86,
     0.73,
-    0.74,
-    0.54,
-    0.9,
-    0.29,
-    0.27,
-    1,
-    0.53
+    0.5,
+    0.45,
+    0.46,
+    0.85,
+    0.69,
+    0.55,
+    0.69,
+    0.34,
+    0.38,
+    0.8
    ],
    "motion": {
-    "elements": 46,
-    "css": 3,
-    "transitions": 43,
-    "scripted": 0,
+    "elements": 50,
+    "css": 2,
+    "transitions": 47,
+    "scripted": 1,
     "videos": 0,
     "playingVideos": 0
    },
@@ -1085,14 +1098,14 @@
      "h": 1024
     },
     "page": {
-     "height": 11788,
-     "screens": 11.5,
-     "words": 1155,
+     "height": 12564,
+     "screens": 12.3,
+     "words": 1112,
      "img": 9,
      "video": 0,
-     "canvas": 0,
+     "canvas": 1,
      "svg": 0,
-     "sections": 9,
+     "sections": 10,
      "horizontalOverflow": 0,
      "overflowCulprits": [],
      "uiFragments": 1,
@@ -1129,8 +1142,8 @@
      "mono": false,
      "align": "left",
      "position": "left",
-     "widthRatio": 0.55,
-     "top": 287,
+     "widthRatio": 0.66,
+     "top": 130,
      "tag": "h1",
      "kind": "heading"
     },
@@ -1158,15 +1171,15 @@
       "mono": false,
       "align": "left",
       "position": "left",
-      "widthRatio": 0.55,
-      "top": 287,
+      "widthRatio": 0.66,
+      "top": 130,
       "tag": "h1",
       "kind": "heading"
      },
      {
-      "text": "Do contrato ao acordo",
+      "text": "Do contrato à negociação",
       "words": 4,
-      "chars": 21,
+      "chars": 24,
       "lines": 1,
       "size": 36,
       "vw": 4.7,
@@ -1180,7 +1193,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 1254,
+      "top": 2080,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1201,7 +1214,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.33,
-      "top": 3076,
+      "top": 3901,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1222,7 +1235,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.67,
-      "top": 4869,
+      "top": 5695,
       "tag": "p",
       "kind": "statement"
      },
@@ -1243,7 +1256,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.44,
-      "top": 5640,
+      "top": 6466,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1264,7 +1277,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.34,
-      "top": 6566,
+      "top": 7391,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1285,7 +1298,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.35,
-      "top": 7194,
+      "top": 8019,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1306,7 +1319,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 10956,
+      "top": 11754,
       "tag": "h2",
       "kind": "heading"
      }
@@ -1353,7 +1366,7 @@
       "tracking": 0,
       "contrast": 15
      },
-     "measureChars": 50,
+     "measureChars": 32,
      "max": {
       "size": 96.8,
       "vw": 12.6,
@@ -1383,8 +1396,17 @@
      "dark": true,
      "sectionBgs": [
       {
+       "color": "#021b3a",
+       "top": 0,
+       "hsl": {
+        "h": 213,
+        "s": 0.93,
+        "l": 0.12
+       }
+      },
+      {
        "color": "#f4f2ee",
-       "top": 3285,
+       "top": 4201,
        "hsl": {
         "h": 40,
         "s": 0.21,
@@ -1393,7 +1415,7 @@
       },
       {
        "color": "#01142c",
-       "top": 4504,
+       "top": 5330,
        "hsl": {
         "h": 213,
         "s": 0.96,
@@ -1402,7 +1424,7 @@
       },
       {
        "color": "#0a2649",
-       "top": 7138,
+       "top": 7963,
        "hsl": {
         "h": 213,
         "s": 0.76,
@@ -1417,7 +1439,7 @@
       },
       {
        "color": "#c3cbd8",
-       "share": 0.21
+       "share": 0.2
       },
       {
        "color": "#1b2433",
@@ -1474,7 +1496,7 @@
      "blurred": 0,
      "roundedBoxes": 1,
      "boxRadius": 99,
-     "squareMedia": 5,
+     "squareMedia": 6,
      "roundedMedia": 0,
      "mediaRadius": 0,
      "textShadow": 0,
@@ -1482,8 +1504,12 @@
     },
     "heroMedia": [
      {
+      "type": "canvas",
+      "ratio": 1
+     },
+     {
       "type": "img",
-      "ratio": 0.26
+      "ratio": 0.49
      }
     ],
     "nav": {
@@ -1506,23 +1532,23 @@
    "load": "load",
    "screens": 12,
    "filled": [
-    0.66,
-    0.35,
-    0.66,
-    0.83,
-    0.71,
-    0.63,
-    0.62,
-    0.73,
-    0.66,
-    0.86,
-    0.54,
-    0.54
+    0.82,
+    0.6,
+    0.82,
+    0.75,
+    0.7,
+    0.79,
+    0.58,
+    0.74,
+    0.55,
+    0.82,
+    0.58,
+    0.6
    ],
    "motion": {
-    "elements": 40,
-    "css": 3,
-    "transitions": 37,
+    "elements": 45,
+    "css": 2,
+    "transitions": 43,
     "scripted": 0,
     "videos": 0,
     "playingVideos": 0
@@ -1533,14 +1559,14 @@
      "h": 844
     },
     "page": {
-     "height": 11964,
-     "screens": 14.2,
-     "words": 1154,
+     "height": 12192,
+     "screens": 14.4,
+     "words": 1111,
      "img": 9,
      "video": 0,
-     "canvas": 0,
+     "canvas": 1,
      "svg": 0,
-     "sections": 9,
+     "sections": 10,
      "horizontalOverflow": 0,
      "overflowCulprits": [],
      "uiFragments": 1,
@@ -1579,7 +1605,7 @@
      "align": "left",
      "position": "center",
      "widthRatio": 0.9,
-     "top": 504,
+     "top": 88,
      "tag": "h1",
      "kind": "heading"
     },
@@ -1608,7 +1634,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 504,
+      "top": 88,
       "tag": "h1",
       "kind": "heading"
      },
@@ -1629,14 +1655,14 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 1005,
+      "top": 1256,
       "tag": "strong",
       "kind": "statement"
      },
      {
-      "text": "Análise inicial sem custo",
-      "words": 4,
-      "chars": 25,
+      "text": "Análise individual",
+      "words": 2,
+      "chars": 18,
       "lines": 1,
       "size": 24,
       "vw": 6.2,
@@ -1650,7 +1676,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 1082,
+      "top": 1333,
       "tag": "strong",
       "kind": "statement"
      },
@@ -1671,14 +1697,14 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.37,
-      "top": 1178,
+      "top": 1429,
       "tag": "a",
       "kind": "statement"
      },
      {
-      "text": "Do contrato ao acordo",
+      "text": "Do contrato à negociação",
       "words": 4,
-      "chars": 21,
+      "chars": 24,
       "lines": 1,
       "size": 36,
       "vw": 9.2,
@@ -1692,7 +1718,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 1410,
+      "top": 1661,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1713,7 +1739,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 1511,
+      "top": 1762,
       "tag": "p",
       "kind": "statement"
      },
@@ -1734,7 +1760,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 2017,
+      "top": 2268,
       "tag": "p",
       "kind": "statement"
      },
@@ -1755,14 +1781,14 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 2473,
+      "top": 2724,
       "tag": "p",
       "kind": "statement"
      },
      {
-      "text": "Se não houver acordo, seguimos com você.",
-      "words": 7,
-      "chars": 40,
+      "text": "Se não houver acordo, avalie os próximos passos.",
+      "words": 8,
+      "chars": 48,
       "lines": 2,
       "size": 24,
       "vw": 6.2,
@@ -1776,7 +1802,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 2954,
+      "top": 3205,
       "tag": "p",
       "kind": "statement"
      },
@@ -1797,7 +1823,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.64,
-      "top": 3556,
+      "top": 3833,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1818,7 +1844,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.59,
-      "top": 3814,
+      "top": 4091,
       "tag": "span",
       "kind": "heading"
      },
@@ -1839,7 +1865,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.43,
-      "top": 4558,
+      "top": 4834,
       "tag": "strong",
       "kind": "statement"
      },
@@ -1860,7 +1886,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.43,
-      "top": 4558,
+      "top": 4834,
       "tag": "strong",
       "kind": "statement"
      },
@@ -1881,7 +1907,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.43,
-      "top": 4759,
+      "top": 5036,
       "tag": "strong",
       "kind": "statement"
      },
@@ -1902,7 +1928,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.43,
-      "top": 4912,
+      "top": 5188,
       "tag": "strong",
       "kind": "statement"
      },
@@ -1923,7 +1949,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.43,
-      "top": 4912,
+      "top": 5188,
       "tag": "strong",
       "kind": "statement"
      },
@@ -1944,7 +1970,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.43,
-      "top": 5092,
+      "top": 5368,
       "tag": "strong",
       "kind": "statement"
      },
@@ -1965,7 +1991,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 5460,
+      "top": 5736,
       "tag": "p",
       "kind": "statement"
      },
@@ -1986,7 +2012,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.86,
-      "top": 5902,
+      "top": 6179,
       "tag": "h2",
       "kind": "heading"
      },
@@ -2007,7 +2033,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.73,
-      "top": 6106,
+      "top": 6383,
       "tag": "h3",
       "kind": "heading"
      },
@@ -2028,7 +2054,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.73,
-      "top": 6106,
+      "top": 6383,
       "tag": "h3",
       "kind": "heading"
      },
@@ -2049,7 +2075,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.73,
-      "top": 6106,
+      "top": 6383,
       "tag": "h3",
       "kind": "heading"
      },
@@ -2070,7 +2096,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.73,
-      "top": 6106,
+      "top": 6383,
       "tag": "h3",
       "kind": "heading"
      },
@@ -2091,7 +2117,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.73,
-      "top": 6288,
+      "top": 6565,
       "tag": "h3",
       "kind": "heading"
      },
@@ -2112,7 +2138,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 6791,
+      "top": 7067,
       "tag": "h2",
       "kind": "heading"
      },
@@ -2133,7 +2159,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 7136,
+      "top": 7412,
       "tag": "p",
       "kind": "statement"
      },
@@ -2154,7 +2180,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.82,
-      "top": 7709,
+      "top": 7985,
       "tag": "h2",
       "kind": "heading"
      },
@@ -2175,7 +2201,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.84,
-      "top": 7844,
+      "top": 8121,
       "tag": "h3",
       "kind": "heading"
      },
@@ -2196,7 +2222,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.84,
-      "top": 8076,
+      "top": 8353,
       "tag": "h3",
       "kind": "heading"
      },
@@ -2217,7 +2243,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.84,
-      "top": 8308,
+      "top": 8559,
       "tag": "dt",
       "kind": "heading"
      },
@@ -2238,7 +2264,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.84,
-      "top": 8373,
+      "top": 8624,
       "tag": "dt",
       "kind": "heading"
      },
@@ -2259,7 +2285,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.84,
-      "top": 8438,
+      "top": 8688,
       "tag": "dt",
       "kind": "heading"
      },
@@ -2280,7 +2306,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 8970,
+      "top": 9244,
       "tag": "h2",
       "kind": "heading"
      },
@@ -2301,14 +2327,14 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 9036,
+      "top": 9287,
       "tag": "dt",
       "kind": "heading"
      },
      {
-      "text": "A análise inicial tem custo?",
+      "text": "Como funciona a análise inicial?",
       "words": 5,
-      "chars": 28,
+      "chars": 32,
       "lines": 1,
       "size": 24,
       "vw": 6.2,
@@ -2322,7 +2348,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 9259,
+      "top": 9510,
       "tag": "dt",
       "kind": "heading"
      },
@@ -2343,7 +2369,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 9456,
+      "top": 9733,
       "tag": "dt",
       "kind": "heading"
      },
@@ -2364,7 +2390,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 9731,
+      "top": 10008,
       "tag": "dt",
       "kind": "heading"
      },
@@ -2385,7 +2411,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 10007,
+      "top": 10307,
       "tag": "dt",
       "kind": "heading"
      },
@@ -2406,7 +2432,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 10255,
+      "top": 10531,
       "tag": "dt",
       "kind": "heading"
      },
@@ -2427,7 +2453,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 10452,
+      "top": 10729,
       "tag": "dt",
       "kind": "heading"
      }
@@ -2457,6 +2483,7 @@
      "familyCount": 2,
      "sizes": [
       14,
+      15,
       16,
       18,
       22,
@@ -2467,7 +2494,7 @@
       43,
       61
      ],
-     "sizeCount": 10,
+     "sizeCount": 11,
      "notLoaded": [],
      "body": {
       "font": "Montserrat",
@@ -2475,7 +2502,7 @@
       "leading": 1.6,
       "weight": 400,
       "tracking": 0,
-      "contrast": 15
+      "contrast": 13.2
      },
      "measureChars": 44,
      "max": {
@@ -2508,7 +2535,7 @@
      "sectionBgs": [
       {
        "color": "#021b3a",
-       "top": 973,
+       "top": 0,
        "hsl": {
         "h": 213,
         "s": 0.93,
@@ -2517,7 +2544,7 @@
       },
       {
        "color": "#f4f2ee",
-       "top": 3790,
+       "top": 4067,
        "hsl": {
         "h": 40,
         "s": 0.21,
@@ -2526,7 +2553,7 @@
       },
       {
        "color": "#01142c",
-       "top": 5364,
+       "top": 5640,
        "hsl": {
         "h": 213,
         "s": 0.96,
@@ -2535,7 +2562,7 @@
       },
       {
        "color": "#0a2649",
-       "top": 6078,
+       "top": 6355,
        "hsl": {
         "h": 213,
         "s": 0.76,
@@ -2550,7 +2577,7 @@
       },
       {
        "color": "#c3cbd8",
-       "share": 0.21
+       "share": 0.2
       },
       {
        "color": "#1b2433",
@@ -2606,7 +2633,7 @@
      "blurred": 0,
      "roundedBoxes": 1,
      "boxRadius": 99,
-     "squareMedia": 5,
+     "squareMedia": 6,
      "roundedMedia": 0,
      "mediaRadius": 0,
      "textShadow": 0,
@@ -2615,14 +2642,18 @@
        "count": 5,
        "iconTopped": false,
        "rounded": false,
-       "top": 6078
+       "top": 6355
       }
      ]
     },
     "heroMedia": [
      {
+      "type": "canvas",
+      "ratio": 1
+     },
+     {
       "type": "img",
-      "ratio": 0.49
+      "ratio": 0.44
      }
     ],
     "nav": {
@@ -2672,9 +2703,20 @@
   },
   {
    "level": "WARN",
+   "id": "pinned-over-picture",
+   "width": 1440,
+   "message": "Pinned large text slides across pictures while the page scrolls: \"Entenda o custo do seu contrato.\" (screen 2, 100% over a picture)",
+   "fix": "Jurors read a pinned title crossing drawings or photographs as a collision. Keep the pictures in the column the title does not occupy, or unpin it.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
    "id": "size-count",
    "width": 390,
-   "message": "10 different font sizes (14, 16, 18, 22, 24, 35, 36, 41, 43, 61).",
+   "message": "11 different font sizes (14, 15, 16, 18, 22, 24, 35, 36, 41, 43, 61).",
    "fix": "A page needs about five: display, heading, lead, body, small."
   }
  ],

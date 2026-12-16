@@ -26,7 +26,15 @@ Público provável: pessoas e empresas com financiamentos ou outras operações 
 
 A pergunta central do visitante é “o que está no meu contrato e qual é o próximo passo?”. A página responde com uma explicação visual do diagnóstico, um roteiro de atendimento e uma pré-análise local que organiza dados antes de abrir o WhatsApp. A interface não apresenta a soma das parcelas acima do principal como cobrança indevida ou economia possível.
 
-Direção visual: azul profundo e ouro do logotipo original, tipografia editorial e imagens de ambientação com luz lateral. O contrato ilustrativo é o momento interativo: o visitante toca em um item e vê a parte correspondente. As fotos de ambientação do rascunho são **geradas**, não instalações, equipe ou casos reais da NRT.
+Direção visual: azul profundo e ouro do logotipo original, tipografia editorial e imagens de ambientação com luz lateral. A balança da marca foi modelada em 3D como cena da abertura: começa inclinada e chega ao equilíbrio durante a rolagem. O contrato ilustrativo mantém a interação por item. As fotos de ambientação são **geradas**, não instalações, equipe ou casos reais da NRT.
+
+## Referências visuais adicionais — 15/12/2026
+
+- [Newsec](https://www.newsec.com.br/): hierarquia direta, grande visual de produto e chamada de ação visível. Referência de clareza e densidade, sem copiar identidade ou composição.
+- [GRS Solução](https://www.grssolucao.com.br/): atmosfera escura, tipografia de grande escala e contraste dramático. Números, depoimentos e promessas dessa empresa não pertencem à NRT.
+- [Dínamo Financeira](https://dinamofinanceira.vercel.app/): fundo grafite, ouro e objeto 3D como centro visual. Na NRT, o objeto escolhido é a balança do próprio logotipo.
+
+A cena usa WebGL local quando há suporte, movimento permitido e dados não estão em modo de economia. A foto da balança fica como alternativa quando a cena não inicia.
 
 ## Pontos a confirmar com a NRT antes de publicar
 
