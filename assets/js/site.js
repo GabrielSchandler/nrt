@@ -55,7 +55,7 @@
 
   /* ---------- Entradas ao rolar ---------- */
   [".painel__lista", ".processo__intro", ".prancha__cabeca p", ".contratos__cabeca p", ".pre__texto > p", ".pre__garantias",
-   ".quiz", ".sobre__emblema", ".sobre__texto > p", ".sobre__valores", ".duvidas__lado p", ".duvida", ".contato__frase",
+   ".quiz", ".pre__foto", ".sobre__visual", ".sobre__texto > p", ".sobre__valores", ".duvidas__lado p", ".duvida", ".contato__frase",
    ".contato__canais", ".manifesto__base", ".etapa", ".modalidade", ".nota"]
     .forEach(function (s) { document.querySelectorAll(s).forEach(function (el) { el.classList.add("revela"); }); });
   // atraso escalonado dentro de cada grupo

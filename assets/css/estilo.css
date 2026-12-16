@@ -856,3 +856,27 @@ html.lenis, html.lenis body { height: auto; }
   .rodape__coluna a { min-height: 44px; }
   .duvidas__lado a, .duvida__resposta a { display: inline-block; padding: 10px 0; margin: -10px 0; }
 }
+
+/* ============ Imagens das etapas, do "sobre" e da pré-análise (16/12/2026) ============ */
+.etapa__foto { position: relative; }
+.etapa__foto--faixa { aspect-ratio: 21 / 9; margin-bottom: 14px; }
+.etapa__foto::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  box-shadow: inset 0 0 0 1px rgba(242, 212, 140, 0.18), inset 0 -60px 80px -40px rgba(1, 12, 30, 0.85);
+}
+
+.sobre__visual { position: relative; width: min(100%, 480px); margin: 0 auto; }
+.sobre__foto { position: relative; overflow: hidden; aspect-ratio: 4 / 5; border-radius: calc(var(--raio) + 6px); box-shadow: 0 50px 90px -45px rgba(0, 0, 0, 0.9), 0 0 0 1px rgba(242, 212, 140, 0.2); }
+.sobre__foto img { width: 100%; height: 100%; object-fit: cover; }
+.sobre__foto::after { content: ""; position: absolute; inset: 0; background: radial-gradient(62% 48% at 50% 50%, rgba(1, 12, 30, 0.86), rgba(1, 12, 30, 0.45) 75%, rgba(1, 12, 30, 0.65)); }
+/* emblema centrado sem transform (a entrada ao rolar já usa transform) */
+.sobre__visual .sobre__emblema { position: absolute; left: 9%; top: 0; margin: 21.5% 0 0; width: 82%; }
+
+.pre__foto { position: relative; margin-top: 36px; overflow: hidden; aspect-ratio: 4 / 3; border-radius: calc(var(--raio) + 4px); box-shadow: 0 40px 80px -40px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(242, 212, 140, 0.18); }
+.pre__foto img { width: 100%; height: 100%; object-fit: cover; }
+
+@media (max-width: 760px) {
+  .etapa__foto--faixa { aspect-ratio: 16 / 9; }
+  .sobre__visual { width: min(100%, 360px); }
+  .pre__foto { display: none; }
+}

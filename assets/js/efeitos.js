@@ -138,7 +138,7 @@
   var progresso = function (r) { return limitar((vh - r.top) / (vh + r.height)); };
 
   var paralaxe = [];
-  document.querySelectorAll(".etapa__foto img, .manifesto__fotos img, .modalidade__foto img, .contato__fundo").forEach(function (img) {
+  document.querySelectorAll(".etapa__foto img, .manifesto__fotos img, .modalidade__foto img, .sobre__foto img, .pre__foto img, .contato__fundo").forEach(function (img) {
     var fundo = img.classList.contains("contato__fundo");
     paralaxe.push({ img: img, ref: img.parentElement, forca: fundo ? 70 : 40 });
   });

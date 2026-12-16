@@ -37,6 +37,7 @@ Em `.claude/skills/`, a partir do artigo da Snyk sobre skills para engenheiros d
 ## Materiais
 
 - `assets/img/logo-original.png`: logotipo enviado pelo cliente. `logo-completo.webp`, `monograma.webp` e ícones são derivados para uso no site.
+- `assets/img/etapa-envio.webp`, `etapa-analise.webp`, `etapa-acordo.webp`, `sobre-escritorio.webp`, `pre-analise.webp` e o fundo de `og.jpg`: geradas no ChatGPT em 16/12/2026 a partir de `PROMPTS-IMAGENS.md` (originais em `assets/img/bruto/chatgpt/`; `justica-extra.jpg` ficou sem uso). O logo do `og.jpg` é aplicado por código.
 - `assets/img/balanca.webp`, `contrato.webp`, `mediacao.webp`, `chaves.webp`, `arquivo.webp` e `fechamento.webp`: imagens de ambientação **geradas**, sem representar local, equipe ou casos reais da empresa. Originais em `assets/img/bruto/`.
 - Fontes EB Garamond e Montserrat em `assets/fonts/`, servidas localmente.
 - CNPJ e canais recebidos no briefing: 68.390.516/0001-23; 0800 2020 176; WhatsApp (11) 95138-1479; nrtmediacoes@gmail.com.
