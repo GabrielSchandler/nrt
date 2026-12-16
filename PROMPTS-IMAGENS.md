@@ -71,3 +71,23 @@ otimização ficam por conta do site.
 | `sobre-escritorio` | Mediação antes do litígio | ao lado do texto, com o emblema da marca sobreposto |
 | `pre-analise` | Pré-análise | abaixo das garantias, na coluna de texto |
 | `og-compartilhamento` | prévia do link (WhatsApp, redes) | o site aplica o logo da NRT na área vazia |
+
+## Rodada 2 (16/12/2026) — opcionais
+
+Com as seis imagens da primeira rodada o site já está completo. Estas duas só melhoram pontos específicos. Usar o
+mesmo bloco de estilo do início deste arquivo.
+
+### 7. `duvidas-lateral` — coluna da seção "Dúvidas frequentes" (proporção 4:5, vertical)
+
+> Uma pilha organizada de pastas de arquivo azul-marinho amarradas com fitas douradas sobre uma mesa de nogueira
+> escura; sobre a pasta do topo, um marcador de página de latão em forma de pequena balança e um par de óculos de
+> leitura com armação dourada, dobrados. Ao fundo, uma estante desfocada com mais pastas. A luz dourada lateral
+> acende o marcador e as fitas; a metade superior da imagem fica em penumbra azul, calma e vazia. Sensação de
+> respostas organizadas e de confiança.
+
+### 8. `contato-celular` — fundo da seção de contato no celular (proporção 9:16, vertical)
+
+> Vista vertical e próxima de uma luminária de mesa de latão com cúpula curva, acesa, posicionada no terço INFERIOR
+> direito da imagem, lançando um círculo de luz quente sobre o canto de uma mesa de nogueira onde repousa uma
+> caneta-tinteiro dourada. Os dois terços SUPERIORES da imagem devem ser uma parede azul-marinho profunda, lisa e
+> escura, com um leve halo de luz, sem objetos, reservada para o número de telefone que o site sobrepõe.
