@@ -51,6 +51,9 @@ function iniciar() {
 
   /* ---------------- renderizador ---------------- */
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, powerPreference: "high-performance" });
+  // se a placa de vídeo descartar a cena, volta a foto da balança em vez de uma tela preta
+  canvas.addEventListener("webglcontextlost", (e) => { e.preventDefault(); raiz.classList.remove("cena-pronta"); });
+  canvas.addEventListener("webglcontextrestored", () => raiz.classList.add("cena-pronta"));
   renderer.setPixelRatio(Math.min(devicePixelRatio, celular ? 1.25 : 1.5));
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
   renderer.toneMappingExposure = 0.92;
@@ -371,6 +374,7 @@ function iniciar() {
     L = palco.clientWidth;
     A = palco.clientHeight;
     renderer.setSize(L, A, false);
+    composer.setPixelRatio(renderer.getPixelRatio());
     composer.setSize(L, A);
     camera.aspect = L / A;
     const retrato = L / A < 0.9;
@@ -416,13 +420,18 @@ function iniciar() {
   let quadros = 0;
   // Se o dispositivo renderizar devagar, reduz a resolução e preserva a cena.
   let somaDt = 0, amostras = 0, economico = false;
+  // os primeiros quadros são lentos em qualquer aparelho (o navegador compila a cena): ficam de fora da medição
+  const forcarEconomico = new URLSearchParams(location.search).has("economico");
+  let aquecimento = 45;
   function medirDesempenho(dt) {
     if (economico || amostras > 90) return;
+    if (aquecimento > 0) { aquecimento--; return; }
     somaDt += dt; amostras++;
-    if (amostras === 90 && somaDt / amostras > 1 / 40) {
+    if (amostras === 90 && (forcarEconomico || somaDt / amostras > 1 / 40)) {
       economico = true;
       brilho.enabled = false;
       renderer.setPixelRatio(1);
+      composer.setPixelRatio(1);
       renderer.shadowMap.type = THREE.PCFShadowMap;
       dimensionar();
     }
