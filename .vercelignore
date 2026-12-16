@@ -1,0 +1,8 @@
+# Arquivos de trabalho que não devem ir para o site publicado
+.claude
+.taste-skill
+assets/img/bruto
+assets/img/logo-original.png
+assets/img/logo-completo.png
+assets/img/monograma.png
+*.md
