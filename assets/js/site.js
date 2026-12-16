@@ -5,26 +5,6 @@
   var WHATSAPP = "5511951381479";
   var reduzMovimento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  /* ---------- Palavra que gira no título ---------- */
-  var giro = document.querySelector(".giro");
-  if (giro && !reduzMovimento) {
-    var palavras = giro.getAttribute("data-palavras").split("|");
-    var alvo = giro.querySelector(".giro__palavra");
-    var i = 0;
-    setInterval(function () {
-      if (document.hidden) return;
-      alvo.classList.add("is-saindo");
-      setTimeout(function () {
-        i = (i + 1) % palavras.length;
-        alvo.textContent = palavras[i];
-        alvo.classList.remove("is-saindo");
-        alvo.classList.add("is-entrando");
-        void alvo.offsetWidth; // força o recálculo para a entrada animar
-        alvo.classList.remove("is-entrando");
-      }, 420);
-    }, 2800);
-  }
-
   /* ---------- Topo: esconde ao descer, volta ao subir ---------- */
   var topo = document.querySelector(".topo");
   var menu = document.getElementById("menu");
@@ -38,7 +18,9 @@
     var menuAberto = menu.classList.contains("is-aberto");
     topo.classList.toggle("is-rolado", y > 40);
     if (!menuAberto) topo.classList.toggle("is-escondido", y > ultimoY && y > 400);
-    if (barra) barra.classList.toggle("is-visivel", y > window.innerHeight * 0.6);
+    if (barra && Math.abs(y - ultimoY) > 4) {
+      barra.classList.toggle("is-visivel", y > window.innerHeight * 0.6 && y < ultimoY);
+    }
     ultimoY = y;
     pedido = false;
   }
@@ -254,7 +236,6 @@
     var total = lerNumero(resp.total);
     var pagas = lerNumero(resp.pagas) || 0;
     var somaParcelas = parcela * total;
-    var acima = somaParcelas - financiado;
     var restante = parcela * Math.max(0, total - pagas);
     var atraso = resp.atraso === "sim" ? "Sim, " + resp.qtdAtraso + " parcela(s)" : "Não";
     var primeiro = resp.nome.trim().split(/\s+/)[0];
@@ -273,9 +254,7 @@
     ].join("\n");
     var link = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(mensagem);
 
-    var destaque = acima > 0
-      ? '<div class="quiz__destaque"><strong>' + moeda(acima) + "</strong><span>é quanto as " + total + " parcelas somam além do valor financiado, entre juros, tarifas, seguros e impostos. A análise mostra quanto disso está de acordo com o contrato.</span></div>"
-      : '<div class="quiz__destaque"><span>Pelos números informados, a soma das parcelas não passa do valor financiado. Vale conferir os dados no contrato; a equipe da NRT ajuda nisso.</span></div>';
+    var destaque = '<div class="quiz__destaque"><strong>' + moeda(somaParcelas) + '</strong><span>é a soma das parcelas que você informou. Esse total não é uma estimativa de economia nem indica, por si só, cobrança indevida. A análise depende do contrato completo.</span></div>';
 
     quiz.innerHTML =
       '<div class="quiz__progresso"><div class="quiz__barra" style="transform:scaleX(1)"></div></div>' +
@@ -286,10 +265,10 @@
         "<div><dt>Valor financiado</dt><dd>" + moeda(financiado) + "</dd></div>" +
         "<div><dt>Parcela</dt><dd>" + moeda(parcela) + "</dd></div>" +
         "<div><dt>Parcelas pagas</dt><dd>" + pagas + " de " + total + "</dd></div>" +
-        "<div><dt>Ainda a pagar</dt><dd>" + moeda(restante) + "</dd></div>" +
+        "<div><dt>Soma das parcelas restantes</dt><dd>" + moeda(restante) + "</dd></div>" +
       "</dl>" + destaque +
       '<p class="quiz__nota">' + (resp.atraso === "sim" ? "Como há parcelas em atraso, fale com a NRT antes de qualquer renegociação. " : "") +
-      "O valor exato só sai do diagnóstico do contrato completo.</p></div>" +
+      "O diagnóstico do contrato completo é necessário para avaliar cobranças e próximos passos.</p></div>" +
       '<div class="quiz__nav"><button type="button" class="quiz__voltar">← Editar respostas</button>' +
       '<a class="botao" href="' + link + '" target="_blank" rel="noopener">Enviar resumo no WhatsApp</a></div>';
 

@@ -1,7 +1,10 @@
 /* NRT Mediações — estilo do site
-   Marca: azul-marinho do logo (#021B3A) + dourado. Títulos em Cormorant Garamond,
+   Marca: azul-marinho do logo (#021B3A) + dourado. Títulos em EB Garamond,
    texto em Montserrat (a mesma família geométrica do "AÇÕES REVISIONAIS" do logo).
    Direção: "quarto escuro" — um único campo marinho do topo ao fim, com objetos acesos. */
+
+@font-face { font-family: "EB Garamond"; src: url("../fonts/eb-garamond-latin.woff2") format("woff2"); font-style: normal; font-weight: 500 600; font-display: swap; }
+@font-face { font-family: "Montserrat"; src: url("../fonts/montserrat-latin.woff2") format("woff2"); font-style: normal; font-weight: 400 600; font-display: swap; }
 
 :root {
   --fundo: #021b3a;
@@ -14,11 +17,11 @@
   --ouro-claro: #edd08e;
   --ouro-escuro: #b08b3e;
 
-  --serifa: "Cormorant", "Times New Roman", serif;
+  --serifa: "EB Garamond", "Times New Roman", serif;
   --sans: "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif;
 
   /* cinco tamanhos, só */
-  --t-gigante: clamp(44px, 7.2vw, 112px);
+  --t-gigante: clamp(40px, 6.4vw, 100px);
   --t-titulo: clamp(36px, 4.6vw, 72px);
   --t-medio: clamp(24px, 2.4vw, 36px);
   --t-texto: 17px;
@@ -57,6 +60,13 @@ ul, ol { list-style: none; }
   text-decoration: none;
 }
 .pular:focus { top: 12px; }
+.marca-intro { position: fixed; inset: 0; z-index: 90; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; background: var(--fundo-fundo); opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .34s var(--curva), visibility 0s linear .34s; }
+.marca-intro img { width: min(40vw, 210px); }
+.marca-intro span { color: var(--ouro-claro); font: 500 clamp(18px, 3vw, 30px)/1.2 var(--serifa); }
+.marca-intro::after { content: ""; display: block; width: min(55vw, 240px); height: 2px; margin-top: 12px; background: var(--ouro); transform: scaleX(0); transform-origin: left; }
+.intro-pendente .marca-intro { opacity: 1; visibility: visible; transition: none; }
+.intro-pendente .marca-intro::after { animation: intro-progresso 1s linear forwards; }
+@keyframes intro-progresso { to { transform: scaleX(1); } }
 
 /* ---------- Botões e links ---------- */
 .botao {
@@ -118,18 +128,14 @@ ul, ol { list-style: none; }
 .abertura {
   max-width: var(--largura); margin: 0 auto;
   padding: 128px var(--margem) 0;
-  display: grid; grid-template-columns: 1.4fr 0.6fr; column-gap: clamp(32px, 5vw, 88px);
-  align-items: end;
+  display: grid; grid-template-columns: 1.3fr 0.7fr; column-gap: clamp(32px, 5vw, 88px);
+  align-items: center;
   min-height: 100svh;
 }
 .abertura__titulo {
   font: 500 var(--t-gigante)/0.98 var(--serifa);
   letter-spacing: -0.03em;
 }
-.giro { display: block; color: var(--ouro); white-space: nowrap; }
-.giro__palavra { display: inline-block; transition: opacity .45s var(--curva), transform .45s var(--curva); }
-.giro__palavra.is-saindo { opacity: 0; transform: translateY(-0.25em); }
-.giro__palavra.is-entrando { opacity: 0; transform: translateY(0.25em); transition: none; }
 .abertura__apoio { margin-top: 32px; max-width: 54ch; font-size: var(--t-texto); color: var(--tinta); }
 .abertura__acoes { margin-top: 36px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; }
 .abertura__imagem { align-self: stretch; display: flex; align-items: flex-end; overflow: hidden; }
@@ -169,6 +175,7 @@ ul, ol { list-style: none; }
   margin-top: 64px;
   display: grid; grid-template-columns: 1fr minmax(340px, 420px) 1fr; gap: clamp(24px, 3vw, 48px);
   align-items: start;
+  perspective: 1400px;
 }
 .notas { display: flex; flex-direction: column; gap: 28px; padding-top: 72px; }
 .notas--esq { text-align: right; }
@@ -182,9 +189,15 @@ ul, ol { list-style: none; }
 .nota:hover strong, .nota:focus-visible strong, .nota.is-ativa strong { color: var(--ouro-claro); }
 
 .contrato {
+  position: relative; isolation: isolate;
   background: #f4f2ee; color: #1b2433; padding: 30px 30px 34px;
   font-size: 14px; line-height: 1.45;
+  transform: rotateY(-6deg) rotateX(3deg); transform-style: preserve-3d;
+  box-shadow: 14px 24px 44px rgba(0, 6, 18, .3);
+  transition: transform .6s var(--curva);
 }
+.contrato::before { content: ""; position: absolute; inset: 0; z-index: -1; background: #b6a383; transform: translate3d(12px, 14px, -18px); }
+.contrato.tem-foco { transform: rotateY(0) rotateX(0); }
 .contrato__cabeca { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-bottom: 14px; border-bottom: 2px solid #1b2433; }
 .contrato__tipo { font: 600 22px/1.1 var(--serifa); }
 .contrato__num { font-size: 12px; color: #5a6476; }
@@ -413,8 +426,7 @@ html:not(.js) .escada__linha { color: var(--tinta); }
   .topo__0800, .topo__acoes .botao { display: none; }
 
   .abertura { grid-template-columns: 1fr; padding-top: 88px; min-height: 0; }
-  .abertura__titulo { font-size: clamp(42px, 12vw, 60px); max-width: none; }
-  .giro { white-space: normal; }
+  .abertura__titulo { font-size: clamp(38px, 10.4vw, 56px); max-width: none; }
   .abertura__apoio { font-size: 16px; margin-top: 20px; }
   .abertura__acoes .botao { width: 100%; }
   .abertura__imagem { grid-row: 1; margin: 0 calc(var(--margem) * -1) 28px; height: 46svh; }
@@ -429,6 +441,8 @@ html:not(.js) .escada__linha { color: var(--tinta); }
 
   .prancha__mesa { grid-template-columns: 1fr; gap: 0; }
   .contrato { margin: 0 calc(var(--margem) * -1); padding: 24px 20px; width: auto; max-width: none; }
+  .contrato, .contrato.tem-foco { transform: none; box-shadow: none; }
+  .contrato::before { display: none; }
   .contrato__campos { grid-template-columns: 1fr 1fr; }
   .notas { margin-top: 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 18px; }
   .notas--dir { margin-top: 8px; }
@@ -500,4 +514,6 @@ html:not(.js) .escada__linha { color: var(--tinta); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
   .js .revela, .js .entra-filho > * { opacity: 1; transform: none; }
+  .contrato, .contrato.tem-foco { transform: none; }
+  .marca-intro { display: none; }
 }

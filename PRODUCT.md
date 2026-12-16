@@ -26,7 +26,7 @@ O visitante pode ter em mãos contrato de financiamento, empréstimo ou outro cr
 
 - Contatos fornecidos pelo cliente: 0800 2020 176, WhatsApp (11) 95138-1479 e nrtmediacoes@gmail.com.
 - CNPJ informado: 68.390.516/0001-23.
-- Modalidades exatas, gratuidade da análise, prazos, cobertura geográfica e parcerias jurídicas ainda não foram confirmados.
+- Confirmado em 15/12/2026: análise inicial sem custo; horário seg.–sex., 9h–18h; 0800 recebe fixo e celular; advogados parceiros existem, mas não são citados no site. Modalidades exatas, prazos e cobertura geográfica ainda não foram confirmados.
 - Nenhum depoimento, selo ou resultado numérico da NRT foi fornecido.
 - A demonstração é local; publicação requer revisão dos dados e autorização separada.
 

@@ -1,6 +1,6 @@
 {
  "url": "index.html",
- "at": "2026-12-15T23:54:25.059Z",
+ "at": "2026-12-16T00:21:02.134Z",
  "allow": [],
  "viewports": [
   {
@@ -9,23 +9,23 @@
    "load": "load",
    "screens": 12,
    "filled": [
-    0.42,
-    0.23,
-    0.3,
-    0.3,
-    0.36,
-    1,
-    0.68,
+    0.43,
+    0.24,
+    0.27,
+    0.28,
     0.38,
-    0.83,
-    0.17,
-    0.2,
+    0.93,
+    0.69,
+    0.39,
+    0.8,
+    0.23,
+    0.24,
     0.87
    ],
    "motion": {
-    "elements": 50,
-    "css": 2,
-    "transitions": 48,
+    "elements": 42,
+    "css": 3,
+    "transitions": 39,
     "scripted": 0,
     "videos": 0,
     "playingVideos": 0
@@ -36,10 +36,10 @@
      "h": 900
     },
     "page": {
-     "height": 11335,
-     "screens": 12.6,
-     "words": 1185,
-     "img": 8,
+     "height": 11392,
+     "screens": 12.7,
+     "words": 1160,
+     "img": 9,
      "video": 0,
      "canvas": 0,
      "svg": 0,
@@ -48,10 +48,11 @@
      "overflowCulprits": [],
      "uiFragments": 1,
      "uiAbuse": false,
-     "realPictures": 7,
+     "realPictures": 8,
      "videoCount": 0,
      "uiPictures": 1,
      "pictureSamples": [
+      "monograma.webp",
       "balanca.webp",
       "mediacao.webp",
       "contrato.webp",
@@ -66,13 +67,13 @@
      "emoji": []
     },
     "hero": {
-     "text": "Revisão justa do seu financiamento",
-     "words": 5,
-     "chars": 34,
+     "text": "Entenda o custo do seu contrato.",
+     "words": 6,
+     "chars": 32,
      "lines": 2,
-     "size": 103.7,
-     "vw": 7.2,
-     "font": "Cormorant",
+     "size": 92.2,
+     "vw": 6.4,
+     "font": "EB Garamond",
      "weight": 500,
      "tracking": -0.03,
      "leading": 0.98,
@@ -81,27 +82,27 @@
      "mono": false,
      "align": "left",
      "position": "left",
-     "widthRatio": 0.54,
-     "top": 396,
+     "widthRatio": 0.5,
+     "top": 273,
      "tag": "h1",
      "kind": "heading"
     },
     "h1": {
-     "text": "Revisão justa do seu financiamento",
-     "words": 5,
+     "text": "Entenda o custo do seu contrato.",
+     "words": 6,
      "lines": 2,
-     "size": 103.7,
-     "font": "Cormorant"
+     "size": 92.2,
+     "font": "EB Garamond"
     },
     "headings": [
      {
-      "text": "Revisão justa do seu financiamento",
-      "words": 5,
-      "chars": 34,
+      "text": "Entenda o custo do seu contrato.",
+      "words": 6,
+      "chars": 32,
       "lines": 2,
-      "size": 103.7,
-      "vw": 7.2,
-      "font": "Cormorant",
+      "size": 92.2,
+      "vw": 6.4,
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.03,
       "leading": 0.98,
@@ -110,8 +111,8 @@
       "mono": false,
       "align": "left",
       "position": "left",
-      "widthRatio": 0.54,
-      "top": 396,
+      "widthRatio": 0.5,
+      "top": 273,
       "tag": "h1",
       "kind": "heading"
      },
@@ -122,7 +123,7 @@
       "lines": 1,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": 0,
       "leading": 1.1,
@@ -131,8 +132,8 @@
       "mono": false,
       "align": "left",
       "position": "right",
-      "widthRatio": 0.13,
-      "top": 916,
+      "widthRatio": 0.15,
+      "top": 914,
       "tag": "a",
       "kind": "statement"
      },
@@ -143,7 +144,7 @@
       "lines": 1,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": 0,
       "leading": 1.1,
@@ -158,13 +159,13 @@
       "kind": "statement"
      },
      {
-      "text": "Mediação primeiro",
-      "words": 2,
-      "chars": 17,
+      "text": "Análise inicial sem custo",
+      "words": 4,
+      "chars": 25,
       "lines": 1,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": 0,
       "leading": 1.1,
@@ -185,7 +186,7 @@
       "lines": 1,
       "size": 66.2,
       "vw": 4.6,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.02,
       "leading": 1.02,
@@ -206,7 +207,7 @@
       "lines": 1,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": 0,
       "leading": 1.15,
@@ -227,7 +228,7 @@
       "lines": 1,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": 0,
       "leading": 1.15,
@@ -237,7 +238,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.43,
-      "top": 1827,
+      "top": 1854,
       "tag": "p",
       "kind": "statement"
      },
@@ -248,7 +249,7 @@
       "lines": 1,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": 0,
       "leading": 1.15,
@@ -258,18 +259,18 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.43,
-      "top": 2248,
+      "top": 2302,
       "tag": "p",
       "kind": "statement"
      },
      {
-      "text": "Se o acordo não vier, a ação revisional.",
-      "words": 8,
+      "text": "Se não houver acordo, seguimos com você.",
+      "words": 7,
       "chars": 40,
       "lines": 1,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": 0,
       "leading": 1.15,
@@ -279,7 +280,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.68,
-      "top": 2697,
+      "top": 2751,
       "tag": "p",
       "kind": "statement"
      },
@@ -290,7 +291,7 @@
       "lines": 2,
       "size": 66.2,
       "vw": 4.6,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.02,
       "leading": 1.02,
@@ -299,8 +300,8 @@
       "mono": false,
       "align": "left",
       "position": "left",
-      "widthRatio": 0.31,
-      "top": 3313,
+      "widthRatio": 0.32,
+      "top": 3367,
       "tag": "h2",
       "kind": "heading"
      },
@@ -311,7 +312,7 @@
       "lines": 1,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": 0,
       "leading": 1.15,
@@ -321,7 +322,7 @@
       "align": "right",
       "position": "left",
       "widthRatio": 0.23,
-      "top": 3670,
+      "top": 3724,
       "tag": "strong",
       "kind": "statement"
      },
@@ -332,7 +333,7 @@
       "lines": 1,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": 0,
       "leading": 1.15,
@@ -342,28 +343,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.23,
-      "top": 3670,
-      "tag": "strong",
-      "kind": "statement"
-     },
-     {
-      "text": "Valor financiado",
-      "words": 2,
-      "chars": 16,
-      "lines": 1,
-      "size": 34.6,
-      "vw": 2.4,
-      "font": "Cormorant",
-      "weight": 600,
-      "tracking": 0,
-      "leading": 1.15,
-      "upper": false,
-      "italic": false,
-      "mono": false,
-      "align": "left",
-      "position": "right",
-      "widthRatio": 0.23,
-      "top": 3811,
+      "top": 3724,
       "tag": "strong",
       "kind": "statement"
      },
@@ -374,7 +354,7 @@
       "lines": 1,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": 0,
       "leading": 1.15,
@@ -384,18 +364,18 @@
       "align": "right",
       "position": "left",
       "widthRatio": 0.23,
-      "top": 3833,
+      "top": 3887,
       "tag": "strong",
       "kind": "statement"
      },
      {
-      "text": "Capitalização e amortização",
-      "words": 3,
-      "chars": 27,
-      "lines": 2,
+      "text": "Valor financiado",
+      "words": 2,
+      "chars": 16,
+      "lines": 1,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": 0,
       "leading": 1.15,
@@ -405,7 +385,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.23,
-      "top": 3974,
+      "top": 3887,
       "tag": "strong",
       "kind": "statement"
      },
@@ -416,7 +396,7 @@
       "lines": 1,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": 0,
       "leading": 1.15,
@@ -426,18 +406,39 @@
       "align": "right",
       "position": "left",
       "widthRatio": 0.23,
-      "top": 3996,
+      "top": 4050,
       "tag": "strong",
       "kind": "statement"
      },
      {
-      "text": "Todo contrato tem um preço justo. Revisar é devolver o equilíbrio a quem paga.",
-      "words": 14,
-      "chars": 78,
-      "lines": 5,
+      "text": "Capitalização e amortização",
+      "words": 3,
+      "chars": 27,
+      "lines": 2,
+      "size": 34.6,
+      "vw": 2.4,
+      "font": "EB Garamond",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.23,
+      "top": 4050,
+      "tag": "strong",
+      "kind": "statement"
+     },
+     {
+      "text": "Clareza muda a conversa.",
+      "words": 4,
+      "chars": 24,
+      "lines": 1,
       "size": 66.2,
       "vw": 4.6,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": -0.02,
       "leading": 1.04,
@@ -447,7 +448,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.67,
-      "top": 4692,
+      "top": 4746,
       "tag": "p",
       "kind": "statement"
      },
@@ -458,7 +459,7 @@
       "lines": 1,
       "size": 66.2,
       "vw": 4.6,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.02,
       "leading": 1.02,
@@ -467,8 +468,8 @@
       "mono": false,
       "align": "left",
       "position": "left",
-      "widthRatio": 0.42,
-      "top": 5587,
+      "widthRatio": 0.43,
+      "top": 5642,
       "tag": "h2",
       "kind": "heading"
      },
@@ -479,7 +480,7 @@
       "lines": 1,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": 0,
       "leading": 1.1,
@@ -489,7 +490,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.25,
-      "top": 5747,
+      "top": 5801,
       "tag": "h3",
       "kind": "heading"
      },
@@ -500,7 +501,7 @@
       "lines": 2,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": 0,
       "leading": 1.1,
@@ -510,7 +511,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.25,
-      "top": 5747,
+      "top": 5801,
       "tag": "h3",
       "kind": "heading"
      },
@@ -521,7 +522,7 @@
       "lines": 1,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": 0,
       "leading": 1.1,
@@ -531,7 +532,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.25,
-      "top": 5747,
+      "top": 5801,
       "tag": "h3",
       "kind": "heading"
      },
@@ -542,7 +543,7 @@
       "lines": 1,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": 0,
       "leading": 1.1,
@@ -552,7 +553,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.25,
-      "top": 5747,
+      "top": 5801,
       "tag": "h3",
       "kind": "heading"
      },
@@ -563,7 +564,7 @@
       "lines": 1,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": 0,
       "leading": 1.1,
@@ -573,18 +574,18 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.34,
-      "top": 6054,
+      "top": 6108,
       "tag": "h3",
       "kind": "heading"
      },
      {
-      "text": "Pré-análise em dois minutos",
-      "words": 4,
-      "chars": 27,
+      "text": "Pré-análise guiada",
+      "words": 2,
+      "chars": 18,
       "lines": 2,
       "size": 66.2,
       "vw": 4.6,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.02,
       "leading": 1.02,
@@ -594,7 +595,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.3,
-      "top": 6593,
+      "top": 6648,
       "tag": "h2",
       "kind": "heading"
      },
@@ -605,7 +606,7 @@
       "lines": 1,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": 0,
       "leading": 1.15,
@@ -615,7 +616,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.38,
-      "top": 6680,
+      "top": 6735,
       "tag": "p",
       "kind": "statement"
      },
@@ -626,7 +627,7 @@
       "lines": 2,
       "size": 66.2,
       "vw": 4.6,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.02,
       "leading": 1.02,
@@ -635,8 +636,8 @@
       "mono": false,
       "align": "left",
       "position": "left",
-      "widthRatio": 0.33,
-      "top": 7309,
+      "widthRatio": 0.34,
+      "top": 7364,
       "tag": "h2",
       "kind": "heading"
      },
@@ -647,7 +648,7 @@
       "lines": 1,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": 0,
       "leading": 1.1,
@@ -657,7 +658,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.25,
-      "top": 7317,
+      "top": 7372,
       "tag": "h3",
       "kind": "heading"
      },
@@ -668,7 +669,7 @@
       "lines": 1,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": 0,
       "leading": 1.1,
@@ -678,7 +679,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.25,
-      "top": 7587,
+      "top": 7614,
       "tag": "h3",
       "kind": "heading"
      },
@@ -689,7 +690,7 @@
       "lines": 1,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": 0,
       "leading": 1.1,
@@ -699,7 +700,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.82,
-      "top": 8389,
+      "top": 8444,
       "tag": "h2",
       "kind": "heading"
      },
@@ -710,7 +711,7 @@
       "lines": 1,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.01,
       "leading": 1.12,
@@ -720,18 +721,18 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.44,
-      "top": 8499,
+      "top": 8554,
       "tag": "dt",
       "kind": "heading"
      },
      {
-      "text": "A NRT é um escritório de advocacia?",
-      "words": 7,
-      "chars": 35,
+      "text": "A análise inicial tem custo?",
+      "words": 5,
+      "chars": 28,
       "lines": 1,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.01,
       "leading": 1.12,
@@ -741,7 +742,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.44,
-      "top": 8699,
+      "top": 8755,
       "tag": "dt",
       "kind": "heading"
      },
@@ -752,7 +753,7 @@
       "lines": 2,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.01,
       "leading": 1.12,
@@ -762,7 +763,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.44,
-      "top": 8899,
+      "top": 8928,
       "tag": "dt",
       "kind": "heading"
      },
@@ -773,7 +774,7 @@
       "lines": 2,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.01,
       "leading": 1.12,
@@ -783,7 +784,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.44,
-      "top": 9126,
+      "top": 9156,
       "tag": "dt",
       "kind": "heading"
      },
@@ -794,7 +795,7 @@
       "lines": 1,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.01,
       "leading": 1.12,
@@ -804,7 +805,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.44,
-      "top": 9353,
+      "top": 9384,
       "tag": "dt",
       "kind": "heading"
      },
@@ -815,7 +816,7 @@
       "lines": 1,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.01,
       "leading": 1.12,
@@ -825,7 +826,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.44,
-      "top": 9525,
+      "top": 9558,
       "tag": "dt",
       "kind": "heading"
      },
@@ -836,7 +837,7 @@
       "lines": 1,
       "size": 34.6,
       "vw": 2.4,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.01,
       "leading": 1.12,
@@ -846,7 +847,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.44,
-      "top": 9725,
+      "top": 9731,
       "tag": "dt",
       "kind": "heading"
      },
@@ -857,7 +858,7 @@
       "lines": 1,
       "size": 181.4,
       "vw": 12.6,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.03,
       "leading": 0.9,
@@ -867,14 +868,14 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 10612,
+      "top": 10647,
       "tag": "h2",
       "kind": "heading"
      }
     ],
     "headingSummary": {
      "count": 37,
-     "maxLines": 5,
+     "maxLines": 2,
      "over2Lines": 0,
      "statements": 15,
      "centered": 0,
@@ -885,12 +886,12 @@
      "families": [
       {
        "family": "Montserrat",
-       "share": 0.86,
+       "share": 0.87,
        "mono": false
       },
       {
-       "family": "Cormorant",
-       "share": 0.14,
+       "family": "EB Garamond",
+       "share": 0.13,
        "mono": false
       }
      ],
@@ -901,7 +902,7 @@
       22,
       35,
       66,
-      104,
+      92,
       181
      ],
      "sizeCount": 7,
@@ -914,11 +915,11 @@
       "tracking": 0,
       "contrast": 15
      },
-     "measureChars": 82,
+     "measureChars": 71,
      "max": {
       "size": 181.4,
       "vw": 12.6,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "text": "0800 2020 176"
      },
      "monoShare": 0,
@@ -945,7 +946,7 @@
      "sectionBgs": [
       {
        "color": "#01142c",
-       "top": 4487,
+       "top": 4542,
        "hsl": {
         "h": 213,
         "s": 0.96,
@@ -954,7 +955,7 @@
       },
       {
        "color": "#0a2649",
-       "top": 7253,
+       "top": 7308,
        "hsl": {
         "h": 213,
         "s": 0.76,
@@ -965,11 +966,11 @@
      "textColors": [
       {
        "color": "#f2efe9",
-       "share": 0.63
+       "share": 0.64
       },
       {
        "color": "#c3cbd8",
-       "share": 0.2
+       "share": 0.21
       },
       {
        "color": "#1b2433",
@@ -981,7 +982,7 @@
       },
       {
        "color": "#d9b566",
-       "share": 0.02
+       "share": 0.01
       }
      ],
      "button": {
@@ -1007,12 +1008,12 @@
      "heroLabels": [
       "Pular para o conteúdo",
       "WhatsApp",
-      "Falar com a NRT no WhatsApp"
+      "Conversar sobre meu contrato"
      ]
     },
     "surfaces": {
      "shadowStatic": 0,
-     "shadowOverlay": 0,
+     "shadowOverlay": 1,
      "shadowSamples": [],
      "gradients": 0,
      "scrims": 0,
@@ -1034,7 +1035,7 @@
     "heroMedia": [
      {
       "type": "img",
-      "ratio": 0.21
+      "ratio": 0.24
      }
     ],
     "nav": {
@@ -1045,7 +1046,7 @@
      "blur": false
     },
     "fontsLoaded": [
-     "cormorant",
+     "eb garamond",
      "montserrat"
     ]
    },
@@ -1057,23 +1058,23 @@
    "load": "load",
    "screens": 12,
    "filled": [
-    0.36,
-    0.44,
-    0.48,
-    0.46,
-    0.76,
-    0.7,
-    0.55,
-    0.82,
-    0.28,
-    0.28,
-    0.93,
-    0.59
+    0.47,
+    0.49,
+    0.51,
+    0.52,
+    0.73,
+    0.74,
+    0.54,
+    0.9,
+    0.29,
+    0.27,
+    1,
+    0.53
    ],
    "motion": {
-    "elements": 50,
-    "css": 2,
-    "transitions": 48,
+    "elements": 46,
+    "css": 3,
+    "transitions": 43,
     "scripted": 0,
     "videos": 0,
     "playingVideos": 0
@@ -1084,10 +1085,10 @@
      "h": 1024
     },
     "page": {
-     "height": 11727,
+     "height": 11788,
      "screens": 11.5,
-     "words": 1182,
-     "img": 8,
+     "words": 1155,
+     "img": 9,
      "video": 0,
      "canvas": 0,
      "svg": 0,
@@ -1096,10 +1097,11 @@
      "overflowCulprits": [],
      "uiFragments": 1,
      "uiAbuse": false,
-     "realPictures": 5,
+     "realPictures": 6,
      "videoCount": 0,
      "uiPictures": 1,
      "pictureSamples": [
+      "monograma.webp",
       "balanca.webp",
       "mediacao.webp",
       "chaves.webp",
@@ -1112,13 +1114,13 @@
      "emoji": []
     },
     "hero": {
-     "text": "Revisão justa do seu capital de giro",
-     "words": 7,
-     "chars": 36,
+     "text": "Entenda o custo do seu contrato.",
+     "words": 6,
+     "chars": 32,
      "lines": 2,
-     "size": 55.3,
-     "vw": 7.2,
-     "font": "Cormorant",
+     "size": 49.2,
+     "vw": 6.4,
+     "font": "EB Garamond",
      "weight": 500,
      "tracking": -0.03,
      "leading": 0.98,
@@ -1127,27 +1129,27 @@
      "mono": false,
      "align": "left",
      "position": "left",
-     "widthRatio": 0.6,
-     "top": 462,
+     "widthRatio": 0.55,
+     "top": 287,
      "tag": "h1",
      "kind": "heading"
     },
     "h1": {
-     "text": "Revisão justa do seu capital de giro",
-     "words": 7,
+     "text": "Entenda o custo do seu contrato.",
+     "words": 6,
      "lines": 2,
-     "size": 55.3,
-     "font": "Cormorant"
+     "size": 49.2,
+     "font": "EB Garamond"
     },
     "headings": [
      {
-      "text": "Revisão justa do seu capital de giro",
-      "words": 7,
-      "chars": 36,
+      "text": "Entenda o custo do seu contrato.",
+      "words": 6,
+      "chars": 32,
       "lines": 2,
-      "size": 55.3,
-      "vw": 7.2,
-      "font": "Cormorant",
+      "size": 49.2,
+      "vw": 6.4,
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.03,
       "leading": 0.98,
@@ -1156,8 +1158,8 @@
       "mono": false,
       "align": "left",
       "position": "left",
-      "widthRatio": 0.6,
-      "top": 462,
+      "widthRatio": 0.55,
+      "top": 287,
       "tag": "h1",
       "kind": "heading"
      },
@@ -1168,7 +1170,7 @@
       "lines": 1,
       "size": 36,
       "vw": 4.7,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.02,
       "leading": 1.02,
@@ -1189,7 +1191,7 @@
       "lines": 2,
       "size": 36,
       "vw": 4.7,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.02,
       "leading": 1.02,
@@ -1198,19 +1200,19 @@
       "mono": false,
       "align": "left",
       "position": "left",
-      "widthRatio": 0.31,
-      "top": 3044,
+      "widthRatio": 0.33,
+      "top": 3076,
       "tag": "h2",
       "kind": "heading"
      },
      {
-      "text": "Todo contrato tem um preço justo. Revisar é devolver o equilíbrio a quem paga.",
-      "words": 14,
-      "chars": 78,
-      "lines": 5,
+      "text": "Clareza muda a conversa.",
+      "words": 4,
+      "chars": 24,
+      "lines": 1,
       "size": 36,
       "vw": 4.7,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": -0.02,
       "leading": 1.04,
@@ -1220,7 +1222,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.67,
-      "top": 4837,
+      "top": 4869,
       "tag": "p",
       "kind": "statement"
      },
@@ -1231,7 +1233,7 @@
       "lines": 1,
       "size": 36,
       "vw": 4.7,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.02,
       "leading": 1.02,
@@ -1240,19 +1242,19 @@
       "mono": false,
       "align": "left",
       "position": "left",
-      "widthRatio": 0.43,
-      "top": 5608,
+      "widthRatio": 0.44,
+      "top": 5640,
       "tag": "h2",
       "kind": "heading"
      },
      {
-      "text": "Pré-análise em dois minutos",
-      "words": 4,
-      "chars": 27,
-      "lines": 2,
+      "text": "Pré-análise guiada",
+      "words": 2,
+      "chars": 18,
+      "lines": 1,
       "size": 36,
       "vw": 4.7,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.02,
       "leading": 1.02,
@@ -1262,7 +1264,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.34,
-      "top": 6506,
+      "top": 6566,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1273,7 +1275,7 @@
       "lines": 2,
       "size": 36,
       "vw": 4.7,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.02,
       "leading": 1.02,
@@ -1282,8 +1284,8 @@
       "mono": false,
       "align": "left",
       "position": "left",
-      "widthRatio": 0.34,
-      "top": 7134,
+      "widthRatio": 0.35,
+      "top": 7194,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1294,7 +1296,7 @@
       "lines": 1,
       "size": 96.8,
       "vw": 12.6,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.03,
       "leading": 0.9,
@@ -1304,14 +1306,14 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 10998,
+      "top": 10956,
       "tag": "h2",
       "kind": "heading"
      }
     ],
     "headingSummary": {
      "count": 8,
-     "maxLines": 5,
+     "maxLines": 2,
      "over2Lines": 0,
      "statements": 1,
      "centered": 0,
@@ -1322,12 +1324,12 @@
      "families": [
       {
        "family": "Montserrat",
-       "share": 0.86,
+       "share": 0.87,
        "mono": false
       },
       {
-       "family": "Cormorant",
-       "share": 0.14,
+       "family": "EB Garamond",
+       "share": 0.13,
        "mono": false
       }
      ],
@@ -1338,7 +1340,7 @@
       22,
       24,
       36,
-      55,
+      49,
       97
      ],
      "sizeCount": 7,
@@ -1351,11 +1353,11 @@
       "tracking": 0,
       "contrast": 15
      },
-     "measureChars": 82,
+     "measureChars": 50,
      "max": {
       "size": 96.8,
       "vw": 12.6,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "text": "0800 2020 176"
      },
      "monoShare": 0,
@@ -1382,7 +1384,7 @@
      "sectionBgs": [
       {
        "color": "#f4f2ee",
-       "top": 3255,
+       "top": 3285,
        "hsl": {
         "h": 40,
         "s": 0.21,
@@ -1391,7 +1393,7 @@
       },
       {
        "color": "#01142c",
-       "top": 4472,
+       "top": 4504,
        "hsl": {
         "h": 213,
         "s": 0.96,
@@ -1400,7 +1402,7 @@
       },
       {
        "color": "#0a2649",
-       "top": 7078,
+       "top": 7138,
        "hsl": {
         "h": 213,
         "s": 0.76,
@@ -1427,7 +1429,7 @@
       },
       {
        "color": "#d9b566",
-       "share": 0.02
+       "share": 0.01
       }
      ],
      "button": {
@@ -1454,12 +1456,12 @@
       "Pular para o conteúdo",
       "WhatsApp",
       "Menu",
-      "Falar com a NRT no WhatsApp"
+      "Conversar sobre meu contrato"
      ]
     },
     "surfaces": {
      "shadowStatic": 0,
-     "shadowOverlay": 0,
+     "shadowOverlay": 1,
      "shadowSamples": [],
      "gradients": 0,
      "scrims": 0,
@@ -1481,7 +1483,7 @@
     "heroMedia": [
      {
       "type": "img",
-      "ratio": 0.22
+      "ratio": 0.26
      }
     ],
     "nav": {
@@ -1492,7 +1494,7 @@
      "blur": false
     },
     "fontsLoaded": [
-     "cormorant",
+     "eb garamond",
      "montserrat"
     ]
    },
@@ -1504,23 +1506,23 @@
    "load": "load",
    "screens": 12,
    "filled": [
-    0.73,
-    0.42,
-    0.73,
-    0.78,
-    0.74,
-    0.73,
-    0.64,
-    0.74,
-    0.61,
-    0.82,
+    0.66,
+    0.35,
+    0.66,
+    0.83,
+    0.71,
     0.63,
-    0.59
+    0.62,
+    0.73,
+    0.66,
+    0.86,
+    0.54,
+    0.54
    ],
    "motion": {
-    "elements": 48,
-    "css": 2,
-    "transitions": 46,
+    "elements": 40,
+    "css": 3,
+    "transitions": 37,
     "scripted": 0,
     "videos": 0,
     "playingVideos": 0
@@ -1531,10 +1533,10 @@
      "h": 844
     },
     "page": {
-     "height": 12202,
-     "screens": 14.5,
-     "words": 1179,
-     "img": 8,
+     "height": 11964,
+     "screens": 14.2,
+     "words": 1154,
+     "img": 9,
      "video": 0,
      "canvas": 0,
      "svg": 0,
@@ -1561,13 +1563,13 @@
      "emoji": []
     },
     "hero": {
-     "text": "Revisão justa do seu financiamento",
-     "words": 5,
-     "chars": 34,
+     "text": "Entenda o custo do seu contrato.",
+     "words": 6,
+     "chars": 32,
      "lines": 2,
-     "size": 46.8,
-     "vw": 12,
-     "font": "Cormorant",
+     "size": 40.6,
+     "vw": 10.4,
+     "font": "EB Garamond",
      "weight": 500,
      "tracking": -0.03,
      "leading": 0.98,
@@ -1582,21 +1584,21 @@
      "kind": "heading"
     },
     "h1": {
-     "text": "Revisão justa do seu financiamento",
-     "words": 5,
+     "text": "Entenda o custo do seu contrato.",
+     "words": 6,
      "lines": 2,
-     "size": 46.8,
-     "font": "Cormorant"
+     "size": 40.6,
+     "font": "EB Garamond"
     },
     "headings": [
      {
-      "text": "Revisão justa do seu financiamento",
-      "words": 5,
-      "chars": 34,
+      "text": "Entenda o custo do seu contrato.",
+      "words": 6,
+      "chars": 32,
       "lines": 2,
-      "size": 46.8,
-      "vw": 12,
-      "font": "Cormorant",
+      "size": 40.6,
+      "vw": 10.4,
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.03,
       "leading": 0.98,
@@ -1617,7 +1619,7 @@
       "lines": 1,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": 0,
       "leading": 1.1,
@@ -1627,18 +1629,18 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 992,
+      "top": 1005,
       "tag": "strong",
       "kind": "statement"
      },
      {
-      "text": "Mediação primeiro",
-      "words": 2,
-      "chars": 17,
+      "text": "Análise inicial sem custo",
+      "words": 4,
+      "chars": 25,
       "lines": 1,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": 0,
       "leading": 1.1,
@@ -1648,7 +1650,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 1091,
+      "top": 1082,
       "tag": "strong",
       "kind": "statement"
      },
@@ -1659,7 +1661,7 @@
       "lines": 1,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": 0,
       "leading": 1.1,
@@ -1668,8 +1670,8 @@
       "mono": false,
       "align": "left",
       "position": "left",
-      "widthRatio": 0.33,
-      "top": 1188,
+      "widthRatio": 0.37,
+      "top": 1178,
       "tag": "a",
       "kind": "statement"
      },
@@ -1680,7 +1682,7 @@
       "lines": 1,
       "size": 36,
       "vw": 9.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.02,
       "leading": 1.02,
@@ -1690,7 +1692,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 1419,
+      "top": 1410,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1701,7 +1703,7 @@
       "lines": 1,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": 0,
       "leading": 1.15,
@@ -1711,7 +1713,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 1520,
+      "top": 1511,
       "tag": "p",
       "kind": "statement"
      },
@@ -1722,7 +1724,7 @@
       "lines": 1,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": 0,
       "leading": 1.15,
@@ -1732,7 +1734,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 2026,
+      "top": 2017,
       "tag": "p",
       "kind": "statement"
      },
@@ -1743,7 +1745,7 @@
       "lines": 1,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": 0,
       "leading": 1.15,
@@ -1753,18 +1755,18 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 2482,
+      "top": 2473,
       "tag": "p",
       "kind": "statement"
      },
      {
-      "text": "Se o acordo não vier, a ação revisional.",
-      "words": 8,
+      "text": "Se não houver acordo, seguimos com você.",
+      "words": 7,
       "chars": 40,
       "lines": 2,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": 0,
       "leading": 1.15,
@@ -1774,7 +1776,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 2963,
+      "top": 2954,
       "tag": "p",
       "kind": "statement"
      },
@@ -1785,7 +1787,7 @@
       "lines": 2,
       "size": 36,
       "vw": 9.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.02,
       "leading": 1.02,
@@ -1794,8 +1796,8 @@
       "mono": false,
       "align": "left",
       "position": "left",
-      "widthRatio": 0.62,
-      "top": 3591,
+      "widthRatio": 0.64,
+      "top": 3556,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1806,7 +1808,7 @@
       "lines": 2,
       "size": 22,
       "vw": 5.6,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": 0,
       "leading": 1.1,
@@ -1815,8 +1817,8 @@
       "mono": false,
       "align": "left",
       "position": "left",
-      "widthRatio": 0.58,
-      "top": 3849,
+      "widthRatio": 0.59,
+      "top": 3814,
       "tag": "span",
       "kind": "heading"
      },
@@ -1827,7 +1829,7 @@
       "lines": 1,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": 0,
       "leading": 1.15,
@@ -1837,7 +1839,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.43,
-      "top": 4592,
+      "top": 4558,
       "tag": "strong",
       "kind": "statement"
      },
@@ -1848,7 +1850,7 @@
       "lines": 2,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": 0,
       "leading": 1.15,
@@ -1858,7 +1860,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.43,
-      "top": 4592,
+      "top": 4558,
       "tag": "strong",
       "kind": "statement"
      },
@@ -1869,7 +1871,7 @@
       "lines": 1,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": 0,
       "leading": 1.15,
@@ -1879,7 +1881,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.43,
-      "top": 4794,
+      "top": 4759,
       "tag": "strong",
       "kind": "statement"
      },
@@ -1890,7 +1892,7 @@
       "lines": 2,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": 0,
       "leading": 1.15,
@@ -1900,7 +1902,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.43,
-      "top": 4968,
+      "top": 4912,
       "tag": "strong",
       "kind": "statement"
      },
@@ -1911,7 +1913,7 @@
       "lines": 1,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": 0,
       "leading": 1.15,
@@ -1921,7 +1923,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.43,
-      "top": 4968,
+      "top": 4912,
       "tag": "strong",
       "kind": "statement"
      },
@@ -1932,7 +1934,7 @@
       "lines": 2,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": 0,
       "leading": 1.15,
@@ -1942,18 +1944,18 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.43,
-      "top": 5148,
+      "top": 5092,
       "tag": "strong",
       "kind": "statement"
      },
      {
-      "text": "Todo contrato tem um preço justo. Revisar é devolver o equilíbrio a quem paga.",
-      "words": 14,
-      "chars": 78,
-      "lines": 5,
+      "text": "Clareza muda a conversa.",
+      "words": 4,
+      "chars": 24,
+      "lines": 1,
       "size": 35.1,
       "vw": 9,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": -0.02,
       "leading": 1.04,
@@ -1963,7 +1965,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 5538,
+      "top": 5460,
       "tag": "p",
       "kind": "statement"
      },
@@ -1974,7 +1976,7 @@
       "lines": 1,
       "size": 36,
       "vw": 9.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.02,
       "leading": 1.02,
@@ -1983,8 +1985,8 @@
       "mono": false,
       "align": "left",
       "position": "center",
-      "widthRatio": 0.85,
-      "top": 6126,
+      "widthRatio": 0.86,
+      "top": 5902,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1995,7 +1997,7 @@
       "lines": 1,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": 0,
       "leading": 1.1,
@@ -2005,7 +2007,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.73,
-      "top": 6330,
+      "top": 6106,
       "tag": "h3",
       "kind": "heading"
      },
@@ -2016,7 +2018,7 @@
       "lines": 1,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": 0,
       "leading": 1.1,
@@ -2026,7 +2028,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.73,
-      "top": 6330,
+      "top": 6106,
       "tag": "h3",
       "kind": "heading"
      },
@@ -2037,7 +2039,7 @@
       "lines": 1,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": 0,
       "leading": 1.1,
@@ -2047,7 +2049,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.73,
-      "top": 6330,
+      "top": 6106,
       "tag": "h3",
       "kind": "heading"
      },
@@ -2058,7 +2060,7 @@
       "lines": 1,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": 0,
       "leading": 1.1,
@@ -2068,7 +2070,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.73,
-      "top": 6330,
+      "top": 6106,
       "tag": "h3",
       "kind": "heading"
      },
@@ -2079,7 +2081,7 @@
       "lines": 1,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": 0,
       "leading": 1.1,
@@ -2089,18 +2091,18 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.73,
-      "top": 6512,
+      "top": 6288,
       "tag": "h3",
       "kind": "heading"
      },
      {
-      "text": "Pré-análise em dois minutos",
-      "words": 4,
-      "chars": 27,
-      "lines": 2,
+      "text": "Pré-análise guiada",
+      "words": 2,
+      "chars": 18,
+      "lines": 1,
       "size": 36,
       "vw": 9.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.02,
       "leading": 1.02,
@@ -2110,7 +2112,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 7015,
+      "top": 6791,
       "tag": "h2",
       "kind": "heading"
      },
@@ -2121,7 +2123,7 @@
       "lines": 1,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": 0,
       "leading": 1.15,
@@ -2131,7 +2133,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 7397,
+      "top": 7136,
       "tag": "p",
       "kind": "statement"
      },
@@ -2142,7 +2144,7 @@
       "lines": 2,
       "size": 42.9,
       "vw": 11,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.02,
       "leading": 1.02,
@@ -2151,8 +2153,8 @@
       "mono": false,
       "align": "left",
       "position": "center",
-      "widthRatio": 0.79,
-      "top": 7970,
+      "widthRatio": 0.82,
+      "top": 7709,
       "tag": "h2",
       "kind": "heading"
      },
@@ -2163,7 +2165,7 @@
       "lines": 1,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": 0,
       "leading": 1.1,
@@ -2173,7 +2175,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.84,
-      "top": 8105,
+      "top": 7844,
       "tag": "h3",
       "kind": "heading"
      },
@@ -2184,7 +2186,7 @@
       "lines": 1,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": 0,
       "leading": 1.1,
@@ -2194,7 +2196,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.84,
-      "top": 8337,
+      "top": 8076,
       "tag": "h3",
       "kind": "heading"
      },
@@ -2205,7 +2207,7 @@
       "lines": 1,
       "size": 22,
       "vw": 5.6,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": 0,
       "leading": 1.1,
@@ -2215,7 +2217,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.84,
-      "top": 8543,
+      "top": 8308,
       "tag": "dt",
       "kind": "heading"
      },
@@ -2226,7 +2228,7 @@
       "lines": 1,
       "size": 22,
       "vw": 5.6,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": 0,
       "leading": 1.1,
@@ -2236,7 +2238,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.84,
-      "top": 8608,
+      "top": 8373,
       "tag": "dt",
       "kind": "heading"
      },
@@ -2247,7 +2249,7 @@
       "lines": 1,
       "size": 22,
       "vw": 5.6,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 600,
       "tracking": 0,
       "leading": 1.1,
@@ -2257,7 +2259,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.84,
-      "top": 8673,
+      "top": 8438,
       "tag": "dt",
       "kind": "heading"
      },
@@ -2268,7 +2270,7 @@
       "lines": 1,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": 0,
       "leading": 1.1,
@@ -2278,7 +2280,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 9229,
+      "top": 8970,
       "tag": "h2",
       "kind": "heading"
      },
@@ -2289,7 +2291,7 @@
       "lines": 1,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.01,
       "leading": 1.12,
@@ -2299,18 +2301,18 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 9271,
+      "top": 9036,
       "tag": "dt",
       "kind": "heading"
      },
      {
-      "text": "A NRT é um escritório de advocacia?",
-      "words": 7,
-      "chars": 35,
+      "text": "A análise inicial tem custo?",
+      "words": 5,
+      "chars": 28,
       "lines": 1,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.01,
       "leading": 1.12,
@@ -2320,7 +2322,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 9494,
+      "top": 9259,
       "tag": "dt",
       "kind": "heading"
      },
@@ -2331,7 +2333,7 @@
       "lines": 2,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.01,
       "leading": 1.12,
@@ -2341,7 +2343,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 9717,
+      "top": 9456,
       "tag": "dt",
       "kind": "heading"
      },
@@ -2352,7 +2354,7 @@
       "lines": 2,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.01,
       "leading": 1.12,
@@ -2362,7 +2364,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 9992,
+      "top": 9731,
       "tag": "dt",
       "kind": "heading"
      },
@@ -2373,7 +2375,7 @@
       "lines": 2,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.01,
       "leading": 1.12,
@@ -2383,7 +2385,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 10291,
+      "top": 10007,
       "tag": "dt",
       "kind": "heading"
      },
@@ -2394,7 +2396,7 @@
       "lines": 1,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.01,
       "leading": 1.12,
@@ -2404,7 +2406,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 10515,
+      "top": 10255,
       "tag": "dt",
       "kind": "heading"
      },
@@ -2415,7 +2417,7 @@
       "lines": 1,
       "size": 24,
       "vw": 6.2,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "weight": 500,
       "tracking": -0.01,
       "leading": 1.12,
@@ -2425,14 +2427,14 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 10738,
+      "top": 10452,
       "tag": "dt",
       "kind": "heading"
      }
     ],
     "headingSummary": {
      "count": 41,
-     "maxLines": 5,
+     "maxLines": 2,
      "over2Lines": 0,
      "statements": 15,
      "centered": 0,
@@ -2443,12 +2445,12 @@
      "families": [
       {
        "family": "Montserrat",
-       "share": 0.86,
+       "share": 0.87,
        "mono": false
       },
       {
-       "family": "Cormorant",
-       "share": 0.14,
+       "family": "EB Garamond",
+       "share": 0.13,
        "mono": false
       }
      ],
@@ -2461,8 +2463,8 @@
       24,
       35,
       36,
+      41,
       43,
-      47,
       61
      ],
      "sizeCount": 10,
@@ -2475,11 +2477,11 @@
       "tracking": 0,
       "contrast": 15
      },
-     "measureChars": 50,
+     "measureChars": 44,
      "max": {
       "size": 60.5,
       "vw": 15.5,
-      "font": "Cormorant",
+      "font": "EB Garamond",
       "text": "0800 2020 176"
      },
      "monoShare": 0,
@@ -2506,7 +2508,7 @@
      "sectionBgs": [
       {
        "color": "#021b3a",
-       "top": 960,
+       "top": 973,
        "hsl": {
         "h": 213,
         "s": 0.93,
@@ -2515,7 +2517,7 @@
       },
       {
        "color": "#f4f2ee",
-       "top": 3825,
+       "top": 3790,
        "hsl": {
         "h": 40,
         "s": 0.21,
@@ -2524,7 +2526,7 @@
       },
       {
        "color": "#01142c",
-       "top": 5442,
+       "top": 5364,
        "hsl": {
         "h": 213,
         "s": 0.96,
@@ -2533,7 +2535,7 @@
       },
       {
        "color": "#0a2649",
-       "top": 6302,
+       "top": 6078,
        "hsl": {
         "h": 213,
         "s": 0.76,
@@ -2544,7 +2546,7 @@
      "textColors": [
       {
        "color": "#f2efe9",
-       "share": 0.63
+       "share": 0.64
       },
       {
        "color": "#c3cbd8",
@@ -2560,7 +2562,7 @@
       },
       {
        "color": "#d9b566",
-       "share": 0.02
+       "share": 0.01
       }
      ],
      "button": {
@@ -2586,7 +2588,7 @@
      "heroLabels": [
       "Pular para o conteúdo",
       "Menu",
-      "Falar com a NRT no WhatsApp"
+      "Conversar sobre meu contrato"
      ]
     },
     "surfaces": {
@@ -2613,14 +2615,14 @@
        "count": 5,
        "iconTopped": false,
        "rounded": false,
-       "top": 6302
+       "top": 6078
       }
      ]
     },
     "heroMedia": [
      {
       "type": "img",
-      "ratio": 0.5
+      "ratio": 0.49
      }
     ],
     "nav": {
@@ -2631,7 +2633,7 @@
      "blur": false
     },
     "fontsLoaded": [
-     "cormorant",
+     "eb garamond",
      "montserrat"
     ]
    },
@@ -2639,13 +2641,6 @@
   }
  ],
  "findings": [
-  {
-   "level": "FAIL",
-   "id": "headline-lines",
-   "width": 1440,
-   "message": "1 headline(s) wrap past two lines at 1440px: \"Todo contrato tem um preço justo. Revisar é devo\" → 5 lines (14 words, 66.2px, a paragraph set above 36px)",
-   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 36px or less."
-  },
   {
    "level": "WARN",
    "id": "palette-cream",
@@ -2676,32 +2671,11 @@
    ]
   },
   {
-   "level": "FAIL",
-   "id": "headline-lines",
-   "width": 768,
-   "message": "1 headline(s) wrap past two lines at 768px: \"Todo contrato tem um preço justo. Revisar é devo\" → 5 lines (14 words, 36px, a paragraph set above 32px)",
-   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 32px or less."
-  },
-  {
-   "level": "FAIL",
-   "id": "headline-lines",
-   "width": 390,
-   "message": "1 headline(s) wrap past two lines at 390px: \"Todo contrato tem um preço justo. Revisar é devo\" → 5 lines (14 words, 35.1px, a paragraph set above 24px)",
-   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 24px or less."
-  },
-  {
    "level": "WARN",
    "id": "size-count",
    "width": 390,
-   "message": "10 different font sizes (14, 16, 18, 22, 24, 35, 36, 43, 47, 61).",
+   "message": "10 different font sizes (14, 16, 18, 22, 24, 35, 36, 41, 43, 61).",
    "fix": "A page needs about five: display, heading, lead, body, small."
-  },
-  {
-   "level": "FAIL",
-   "id": "covered-text",
-   "width": 390,
-   "message": "Large text lies under another element at some scroll position: \"Então, buscamos o acordo.\" (screen 3, 100% hidden)",
-   "fix": "Nothing may sit on top of a headline or statement. Move the picture, shorten the pinned run, or raise the text above it (z-index) and give it a ground."
   }
  ],
  "images": [
