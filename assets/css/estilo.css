@@ -503,7 +503,7 @@ html:not(.js) .manifesto__palavra::after { clip-path: none; }
 .duvidas { max-width: var(--largura); margin: var(--entre) auto 0; padding: 0 var(--margem); display: grid; grid-template-columns: 0.75fr 1.25fr; gap: clamp(32px, 6vw, 96px); align-items: start; }
 .duvidas__lado { position: sticky; top: calc(var(--topo-altura) + 40px); }
 .duvidas__lado p { margin-top: 20px; max-width: 32ch; color: var(--nevoa); }
-.duvidas__lado a { color: var(--ouro-vivo); text-underline-offset: 3px; white-space: nowrap; }
+.duvidas__lado p a { color: var(--ouro-vivo); text-underline-offset: 3px; white-space: nowrap; }
 .duvidas__lista { display: grid; gap: 10px; }
 .duvida { border-radius: var(--raio); background: rgba(11, 37, 71, 0.4); border: 1px solid var(--vidro-borda); transition: border-color .3s, background-color .3s; }
 .duvida[open] { border-color: var(--ouro-linha); background: rgba(11, 37, 71, 0.65); }
@@ -854,7 +854,7 @@ html.lenis, html.lenis body { height: auto; }
 .contato__canais li { padding-top: 10px; padding-bottom: 8px; }
 @media (max-width: 760px) {
   .rodape__coluna a { min-height: 44px; }
-  .duvidas__lado a, .duvida__resposta a { display: inline-block; padding: 10px 0; margin: -10px 0; }
+  .duvidas__lado p a, .duvida__resposta a { display: inline-block; padding: 10px 0; margin: -10px 0; }
 }
 
 /* ============ Imagens das etapas, do "sobre" e da pré-análise (16/12/2026) ============ */
@@ -879,4 +879,76 @@ html.lenis, html.lenis body { height: auto; }
   .etapa__foto--faixa { aspect-ratio: 16 / 9; }
   .sobre__visual { width: min(100%, 360px); }
   .pre__foto { display: none; }
+}
+
+/* ============ Conversão e credibilidade (16/12/2026) ============ */
+.abertura__titulo { max-width: 18ch; }
+
+/* o que a análise inicial entrega */
+.entrega { max-width: var(--largura); margin: var(--entre) auto 0; padding: 0 var(--margem); }
+.entrega__cabeca { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 64px; align-items: end; }
+.entrega__cabeca p { max-width: 46ch; color: var(--nevoa); }
+.entrega__grade { margin-top: 48px; display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 20px; align-items: stretch; }
+.entrega__lista { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.entrega__lista li {
+  position: relative; padding: 26px 24px 24px 64px; border-radius: var(--raio);
+  background: rgba(11, 37, 71, 0.45); border: 1px solid var(--vidro-borda);
+}
+.entrega__lista li::before {
+  content: ""; position: absolute; left: 22px; top: 26px; width: 26px; height: 26px; border-radius: 50%;
+  background: var(--ouro-fundo) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.6 2.5L12 5.5' fill='none' stroke='%23f2d48c' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 16px no-repeat;
+  box-shadow: 0 0 0 1px var(--ouro-linha), 0 0 18px rgba(217, 181, 102, 0.25);
+}
+.entrega__lista strong { display: block; font: 600 1.3rem/1.2 var(--serifa); color: var(--marfim); }
+.entrega__lista span { display: block; margin-top: 6px; font-size: 0.9375rem; color: var(--nevoa); line-height: 1.55; }
+.entrega__cartao {
+  position: relative; display: flex; flex-direction: column; gap: 16px; padding: 30px 28px;
+  border-radius: calc(var(--raio) + 6px); border: 1px solid var(--ouro-linha);
+  background: linear-gradient(160deg, rgba(217, 181, 102, 0.14), rgba(11, 37, 71, 0.6) 55%);
+  box-shadow: 0 40px 80px -40px rgba(0, 0, 0, 0.85);
+}
+.entrega__cartao h3 { font: 600 1.45rem/1.15 var(--serifa); color: var(--ouro-vivo); }
+.entrega__cartao ul { display: grid; gap: 10px; }
+.entrega__cartao li { position: relative; padding-left: 22px; font-size: 0.9688rem; }
+.entrega__cartao li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 8px; height: 8px; border-radius: 2px; transform: rotate(45deg); border: 1.5px solid var(--ouro); }
+.entrega__cartao .botao { margin-top: auto; white-space: normal; text-align: center; line-height: 1.25; padding-top: 14px; padding-bottom: 14px; }
+.entrega__nota { font-size: 0.8125rem; color: var(--nevoa); }
+
+/* chamada na coluna fixa do processo */
+.processo__cta { margin-top: 28px; }
+
+/* compromissos */
+.compromissos { max-width: var(--largura); margin: var(--entre) auto 0; padding: 0 var(--margem); }
+.compromissos__lista { margin-top: 44px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.compromissos__lista li { display: flex; flex-direction: column; gap: 8px; padding: 26px 22px; border-radius: var(--raio); background: rgba(11, 37, 71, 0.4); border: 1px solid var(--vidro-borda); transition: border-color .3s, background-color .3s; }
+.compromissos__lista li:hover { border-color: var(--ouro-linha); background: rgba(11, 37, 71, 0.6); }
+.compromissos__lista svg { width: 40px; height: 40px; padding: 8px; margin-bottom: 6px; border-radius: 12px; background: var(--ouro-fundo); stroke: var(--ouro-vivo); stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.compromissos__lista strong { font: 600 1.25rem/1.2 var(--serifa); }
+.compromissos__lista span { font-size: 0.9375rem; color: var(--nevoa); line-height: 1.55; }
+.compromissos__lista a { color: var(--ouro-vivo); text-underline-offset: 3px; }
+.compromissos__empresa { margin-top: 22px; font-size: 0.8125rem; color: var(--nevoa); }
+
+/* dúvidas: chamada e foto na coluna */
+.duvidas__cta { margin-top: 22px; }
+.duvidas__foto { margin-top: 32px; overflow: hidden; aspect-ratio: 4 / 5; border-radius: calc(var(--raio) + 4px); box-shadow: 0 40px 80px -40px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(242, 212, 140, 0.18); }
+.duvidas__foto img { width: 100%; height: 100%; object-fit: cover; }
+
+/* contato: imagem vertical própria no celular e selo da empresa */
+.contato__picture { display: contents; }
+.contato__selo { grid-column: 1 / -1; font-size: 0.8125rem; color: var(--nevoa); }
+
+@media (max-width: 1024px) {
+  .entrega__cabeca { grid-template-columns: 1fr; }
+  .entrega__grade { grid-template-columns: 1fr; }
+  .compromissos__lista { grid-template-columns: 1fr 1fr; }
+  .duvidas__foto { display: none; }
+  .processo__cta { display: none; }
+}
+@media (max-width: 760px) {
+  .entrega__lista { grid-template-columns: 1fr; }
+  .entrega__lista li { padding: 20px 18px 20px 56px; }
+  .entrega__lista li::before { left: 18px; top: 21px; }
+  .compromissos__lista { grid-template-columns: 1fr; }
+  .contato__fundo { object-position: 60% 100%; opacity: .9; }
+  .duvidas__cta { width: 100%; }
 }

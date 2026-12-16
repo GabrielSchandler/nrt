@@ -51,3 +51,5 @@ As fontes de pesquisa, os limites de verificação e a estratégia estão em `RE
 3. Política de privacidade operacional, incluindo documentos recebidos, compartilhamento e retenção.
 4. Domínio definitivo para `canonical`, `og:image` com URL absoluta e ferramentas de medição, se desejadas.
 5. Fotos, casos e avaliações próprios para reforçar a prova de confiança sem inventar resultados.
+6. **Textos de conversão de 16/12/2026 a confirmar com a NRT:** (a) as condições do serviço são apresentadas antes de qualquer contratação, sem custo para quem não seguir; (b) o atendimento é todo a distância (WhatsApp, 0800, e-mail), sem necessidade de ir a um escritório; (c) nenhuma medida é tomada em nome do cliente sem a autorização dele.
+7. **Credibilidade que só a NRT pode fornecer** (nada disso foi inventado no site): domínio próprio .com.br e e-mail no domínio no lugar do Gmail; avaliações reais (Google Meu Negócio); fotos reais da equipe ou do escritório; endereço, se houver atendimento presencial; tempo de atuação.
