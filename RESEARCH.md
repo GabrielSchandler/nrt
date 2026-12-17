@@ -24,7 +24,7 @@ Consulta em 15/12/2026. Este documento separa informações fornecidas pelo clie
 
 Público provável: pessoas e empresas com financiamentos ou outras operações de crédito que querem entender parcelas, encargos e possibilidades de negociação. É uma inferência baseada no briefing e na referência, não um dado de pesquisa de clientes da NRT.
 
-A pergunta central do visitante é “o que está no meu contrato e qual é o próximo passo?”. A página responde com uma explicação visual do diagnóstico, um roteiro de atendimento e uma pré-análise local que organiza dados antes de abrir o WhatsApp. A interface não apresenta a soma das parcelas acima do principal como cobrança indevida ou economia possível.
+A pergunta central do visitante é “estou pagando mais do que deveria e o que a NRT pode fazer?”. A página responde com uma oferta direta de avaliação com consultor pelo WhatsApp. O formulário local apenas organiza dados básicos para a conversa: não calcula resultado, não afirma abusividade e não estima economia. A revisão completa, com os documentos necessários, vem após a contratação, conforme orientação do responsável em 17/12/2026.
 
 Direção visual: azul profundo e ouro do logotipo original, tipografia editorial e imagens de ambientação com luz lateral. A balança da marca foi modelada em 3D como cena da abertura: começa inclinada e chega ao equilíbrio durante a rolagem. O contrato ilustrativo mantém a interação por item. As fotos de ambientação são **geradas**, não instalações, equipe ou casos reais da NRT.
 

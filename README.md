@@ -27,10 +27,10 @@ Em `.claude/skills/`, a partir do artigo da Snyk sobre skills para engenheiros d
 
 ## Conteúdo e funcionamento
 
-- Abertura com proposta de valor, WhatsApp, pré-análise e selos das condições (análise sem custo, horário, 0800).
+- Abertura com proposta de valor, WhatsApp, preparação dos dados básicos e condições do atendimento (avaliação inicial gratuita, horário, 0800).
 - Balança 3D da marca, iluminada e ligada à rolagem, com foto alternativa para WebGL indisponível e movimento reduzido. O 3D usa Three.js local, com licença em `assets/vendor/three/LICENSE`; a rolagem suave usa Lenis local (`assets/vendor/lenis/`).
 - Etapas de análise e mediação, contrato ilustrativo com itens interativos, modalidades de crédito e dúvidas frequentes.
-- Pré-análise guiada: as respostas permanecem no navegador até o visitante optar por abrir a mensagem no WhatsApp. A soma exibida é informativa e não representa economia ou cobrança indevida.
+- Preparação da conversa: o visitante informa dados básicos e revisa a mensagem antes de enviá-la pelo WhatsApp. O site não calcula nem apresenta um diagnóstico; a avaliação é feita por um consultor.
 - Página de privacidade em versão demonstrativa; deve ser validada com a operação real da NRT antes da publicação.
 - Layout para computador, tablet e celular, com navegação por teclado, estado de foco, redução de movimento e contato fixo no celular.
 
@@ -48,6 +48,7 @@ As fontes de pesquisa, os limites de verificação e a estratégia estão em `RE
 
 1. Modalidades de contrato atendidas, abrangência geográfica e prazos da análise.
 2. **Confirmado pelo cliente em 15/12/2026:** análise inicial sem custo; atendimento de segunda a sexta, das 9h às 18h; o 0800 recebe ligações de fixo e celular.
+   **Atualizado pelo responsável em 17/12/2026:** a conversa inicial com o consultor começa com dados básicos; documentos para revisão completa são solicitados após a contratação. O resultado, inclusive quando não há sinais de cobrança questionável, é informado pelo WhatsApp.
 3. Política de privacidade operacional, incluindo documentos recebidos, compartilhamento e retenção.
 4. Domínio definitivo para `canonical`, `og:image` com URL absoluta e ferramentas de medição, se desejadas.
 5. Fotos, casos e avaliações próprios para reforçar a prova de confiança sem inventar resultados.
