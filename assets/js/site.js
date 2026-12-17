@@ -1,5 +1,5 @@
 // NRT Mediações — comportamento essencial do site (sem dependências).
-// Menu, topo, notas do contrato e pré-análise. Efeitos visuais ficam em efeitos.js.
+// Menu, topo, notas do contrato e preparação da conversa. Efeitos visuais ficam em efeitos.js.
 (function () {
   "use strict";
 
@@ -124,7 +124,7 @@
     });
   });
 
-  /* ---------- Pré-análise ---------- */
+  /* ---------- Dados básicos para o consultor ---------- */
   var quiz = document.getElementById("quiz");
   if (!quiz) return;
 
@@ -141,10 +141,7 @@
     { chave: "instituicao", pergunta: "Com qual banco ou financeira?", tipo: "texto", dica: "Ex.: Banco do Brasil, Santander, Aymoré" },
     { chave: "financiado", pergunta: "Qual foi o valor financiado ou emprestado?", tipo: "moeda", dica: "45.000" },
     { chave: "parcela", pergunta: "Qual é o valor da parcela mensal?", tipo: "moeda", dica: "1.250" },
-    { chave: "total", pergunta: "Quantas parcelas o contrato tem ao todo?", tipo: "inteiro", dica: "48" },
-    { chave: "pagas", pergunta: "Quantas parcelas você já pagou?", tipo: "inteiro", dica: "12" },
-    { chave: "atraso", pergunta: "Há parcelas em atraso?", tipo: "opcoes", opcoes: [{ valor: "nao", rotulo: "Não" }, { valor: "sim", rotulo: "Sim" }] },
-    { chave: "qtdAtraso", pergunta: "Quantas parcelas estão em atraso?", tipo: "inteiro", dica: "2", se: function (r) { return r.atraso === "sim"; } }
+    { chave: "total", pergunta: "Quantas parcelas o contrato tem ao todo?", tipo: "inteiro", dica: "48" }
   ];
 
   var resp = {};
@@ -166,9 +163,8 @@
   function validar(p, valor) {
     if (p.tipo === "texto") return valor.trim().length >= 2 ? "" : "Preencha para continuar.";
     var n = lerNumero(valor);
-    if (!(n > 0) && !(p.chave === "pagas" && n === 0) && !(p.chave === "qtdAtraso" && n > 0)) return "Informe um número maior que zero.";
+    if (!(n > 0)) return "Informe um número maior que zero.";
     if (p.tipo === "inteiro" && Math.round(n) !== n) return "Use um número inteiro.";
-    if (p.chave === "pagas" && n > lerNumero(resp.total)) return "Não pode passar do total de parcelas.";
     return "";
   }
 
@@ -194,7 +190,7 @@
     var ultima = indice === lista.length - 1;
     html += '<div class="quiz__nav"><button type="button" class="quiz__voltar"' + (indice === 0 ? " hidden" : "") + ">← Voltar</button>" +
       '<span class="quiz__passo">' + (indice + 1) + " de " + lista.length + "</span>" +
-      (p.tipo === "opcoes" ? "" : '<button type="button" class="botao quiz__avancar">' + (ultima ? "Ver meu resumo" : "Continuar") + "</button>") + "</div>";
+      (p.tipo === "opcoes" ? "" : '<button type="button" class="botao quiz__avancar">' + (ultima ? "Revisar meus dados" : "Continuar") + "</button>") + "</div>";
     quiz.innerHTML = html;
 
     var entrada = quiz.querySelector(".quiz__entrada");
@@ -237,43 +233,34 @@
     var financiado = lerNumero(resp.financiado);
     var parcela = lerNumero(resp.parcela);
     var total = lerNumero(resp.total);
-    var pagas = lerNumero(resp.pagas) || 0;
-    var somaParcelas = parcela * total;
-    var restante = parcela * Math.max(0, total - pagas);
-    var atraso = resp.atraso === "sim" ? "Sim, " + resp.qtdAtraso + " parcela(s)" : "Não";
     var primeiro = resp.nome.trim().split(/\s+/)[0];
 
     var mensagem = [
-      "Olá! Me chamo " + resp.nome.trim() + " e fiz a pré-análise no site da NRT.",
+      "Olá! Me chamo " + resp.nome.trim() + " e quero saber se estou pagando a mais no meu contrato.",
       "",
-      "Contrato: " + tipo,
+      "Tipo de contrato: " + tipo,
       "Instituição: " + resp.instituicao,
       "Valor financiado: " + moeda(financiado),
-      "Parcela: " + moeda(parcela),
-      "Parcelas: " + pagas + " pagas de " + total,
-      "Em atraso: " + atraso,
+      "Valor da parcela: " + moeda(parcela),
+      "Quantidade de parcelas: " + total,
       "",
-      "Gostaria de uma análise do meu contrato."
+      "Gostaria de falar com um consultor da NRT sobre esses números."
     ].join("\n");
     var link = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(mensagem);
 
-    var destaque = '<div class="quiz__destaque"><strong>' + moeda(somaParcelas) + '</strong><span>é a soma das parcelas que você informou. Esse total não é uma estimativa de economia nem indica, por si só, cobrança indevida. A análise depende do contrato completo.</span></div>';
-
     quiz.innerHTML =
       '<div class="quiz__progresso"><div class="quiz__barra" style="transform:scaleX(1)"></div></div>' +
-      '<div class="quiz__corpo"><p class="quiz__pergunta">' + escapar(primeiro) + ", este é o resumo do seu contrato.</p>" +
+      '<div class="quiz__corpo"><p class="quiz__pergunta">' + escapar(primeiro) + ", seus dados estão prontos para o consultor.</p>" +
       '<dl class="quiz__resumo">' +
         "<div><dt>Contrato</dt><dd>" + escapar(tipo) + "</dd></div>" +
         "<div><dt>Instituição</dt><dd>" + escapar(resp.instituicao) + "</dd></div>" +
         "<div><dt>Valor financiado</dt><dd>" + moeda(financiado) + "</dd></div>" +
         "<div><dt>Parcela</dt><dd>" + moeda(parcela) + "</dd></div>" +
-        "<div><dt>Parcelas pagas</dt><dd>" + pagas + " de " + total + "</dd></div>" +
-        "<div><dt>Soma das parcelas restantes</dt><dd>" + moeda(restante) + "</dd></div>" +
-      "</dl>" + destaque +
-      '<p class="quiz__nota">' + (resp.atraso === "sim" ? "Como há parcelas em atraso, fale com a NRT antes de qualquer renegociação. " : "") +
-      "O diagnóstico do contrato completo é necessário para avaliar cobranças e próximos passos.</p></div>" +
+        "<div><dt>Parcelas</dt><dd>" + total + "</dd></div>" +
+      "</dl>" +
+      '<p class="quiz__nota">O site organiza as informações. A avaliação acontece na conversa com o consultor da NRT pelo WhatsApp.</p></div>' +
       '<div class="quiz__nav"><button type="button" class="quiz__voltar">← Editar respostas</button>' +
-      '<a class="botao" href="' + link + '" target="_blank" rel="noopener">Enviar resumo no WhatsApp</a></div>';
+      '<a class="botao" href="' + link + '" target="_blank" rel="noopener">Falar com consultor no WhatsApp</a></div>';
 
     quiz.querySelector(".quiz__voltar").addEventListener("click", function () { indice = 0; desenharPergunta(true); });
   }
